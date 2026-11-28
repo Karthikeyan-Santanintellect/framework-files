@@ -6,7 +6,7 @@ Neo4j graph.
 
 Each framework is extracted from its authoritative source document (statute, regulation,
 standard or official catalog) into a set of node CSVs and relationship CSVs, then loaded into
-the Neo4j Aura instance (database `d7883150`).
+the Neo4j Aura instance (database `7f7a908f`).
 
 The 90 come from two passes. **26** were extracted first and verified against their sources in
 [verdict.md](verdict.md). A further **64** were extracted from the knowledge base into
@@ -15,17 +15,21 @@ verified**. See [New sources/source-audit.md](New sources/source-audit.md).
 
 ## Graph contents
 
-**94 frameworks + 5 source catalogues · 72,731 nodes · 144,893 relationships · 692 node labels · 1,030 relationship types**
+**94 frameworks + 5 source catalogues · 72,748 nodes · 146,274 relationships · 695 node labels · 1,034 relationship types**
 
 The 94 frameworks are the 26 originally verified, the 64 from `New sources/`, `201 CMR 17` and
 `42 CFR Part 2` (verified and loaded 2026-07-23), and `ISO/IEC 42001:2023` and `ISO/IEC 27701:2025`
 (built and loaded 2026-07-23). Five further **source catalogues** are in the same graph but are
 not frameworks — see [Source catalogues](#source-catalogues-not-frameworks).
 
-These totals were re-measured against the live database on 2026-07-28, after `DTOP Catalogs`
-and `GOLDEN TEMPLATES` were loaded. Those two loads account for 3,449 of the nodes and 8,170
-of the relationships; the remaining difference from the previously published figures is earlier
-drift that had not been written back here.
+These totals were re-measured on 2026-11-28, after the whole graph was reloaded into a new Aura
+instance (`7f7a908f`) when the previous one (`d7883150`) expired. The reload added 17 nodes,
+3 labels and 4 relationship types that had never loaded before: HITECH's 6 `ImplementationSpec`
+nodes (one CSV row used different column names and nulled the merge key) and PCI DSS's 8
+`AssessmentInstrument` and 3 `AuthenticationFactor` nodes (their CSVs had no header row), with
+the 363 relationships that join them. The rest of the relationship difference from the
+2026-07-28 figures (72,731 nodes, 144,893 relationships) is HITECH's unfiltered joins reaching
+the new specs and drift that had not been written back here.
 
 The overall relationship count is lower than earlier revisions because the HIPAA and the four ISO
 relationship layers (27001, 27002, 42001, 27701) were rebuilt to join on the keys the source CSVs
@@ -61,35 +65,37 @@ Each such edge is counted once for each of the two frameworks it connects.
 |---|-----------|----------|------:|--------------:|----------------:|
 | 1 | CIS Controls | `CIS CONTROLS 8.1` | 188 | 823 | 283 |
 | 2 | CPA | `CPA 1.0` | 201 | 342 | 25 |
-| 3 | CPRA | `CPRA 2.0` | 182 | 855 | 8 |
-| 4 | DORA | `DORA 2022/2554` | 222 | 1,781 | 70 |
-| 5 | DPDPA | `DPDPA 1.0` | 296 | 4,312 | 88 |
+| 3 | CPRA | `CPRA 2.0` | 182 | 855 | 19 |
+| 4 | DORA | `DORA 2022/2554` | 222 | 1,781 | 72 |
+| 5 | DPDPA | `DPDPA 1.0` | 296 | 4,312 | 98 |
 | 6 | GDPR | `GDPR 2016/679` | 596 | 14,109 | 85 |
-| 7 | GLBA | `GLBA 1999` | 69 | 342 | 74 |
-| 8 | HIPAA | `HIPAA 2026` | 244 | 536 | 33 |
-| 9 | HITECH | `HITECH_ACT_2009` | 200 | 5,591 | 40 |
-| 10 | HITRUST | `HITRUST 11.6.0` | 1,197 | 1,862 | 60 |
+| 7 | GLBA | `GLBA 1999` | 69 | 342 | 78 |
+| 8 | HIPAA | `HIPAA 2026` | 263 | 578 | 33 |
+| 9 | HITECH | `HITECH_ACT_2009` | 208 | 6,035 | 78 |
+| 10 | HITRUST | `HITRUST 11.6.0` | 1,197 | 1,862 | 78 |
 | 11 | ISO 27001 | `ISO27001_2022` | 269 | 391 | 323 |
 | 12 | ISO 27002 | `ISO27002_2022` | 221 | 220 | 503 |
-| 13 | NERC CIP | `NERC_CIP` | 246 | 484 | 0 |
+| 13 | NERC CIP | `NERC_CIP` | 246 | 484 | 128 |
 | 14 | NIS 2 | `NIS2-EU-2022-2555` | 228 | 2,998 | 266 |
 | 15 | NIST AI RMF | `NIST_AI_RMF_1.0` | 96 | 1,448 | 247 |
 | 16 | NIST CSF 2.0 | `NIST_CSF_2.0` | 135 | 134 | 1,246 |
 | 17 | NIST PMF 1.0 | `NIST_PMF_1.0` | 169 | 168 | 361 |
 | 18 | NIST PMF 1.1 | `NIST_PMF_1.1` | 137 | 144 | 0 |
 | 19 | NIST RMF | `NIST_RMF_5.2` | 114 | 137 | 38 |
-| 20 | PCI DSS | `PCI-DSS 4.0` | 233 | 5,167 | 0 |
-| 21 | SCF | `SCF-2025.4` | 1,485 | 1,484 | 3,599 |
+| 20 | PCI DSS | `PCI-DSS 4.0` | 244 | 5,194 | 0 |
+| 21 | SCF | `SCF-2025.4` | 1,485 | 1,484 | 4,444 |
 | 22 | SEC Cyber Rule | `SEC-2023` | 72 | 85 | 0 |
 | 23 | SHIELD | `NY SHIELD 1.0` | 85 | 109 | 108 |
-| 24 | TDPSA | `TDPSA 2023` | 160 | 175 | 26 |
-| 25 | TISAX | `TISAX 2.8` | 60 | 39 | 9 |
-| 26 | VCDPA | `VCDPA 2023` | 294 | 1,505 | 54 |
-| | **Total** | | **7,399** | **45,241** | **7,546** |
+| 24 | TDPSA | `TDPSA 2023` | 160 | 175 | 27 |
+| 25 | TISAX | `TISAX 2.8` | 60 | 39 | 18 |
+| 26 | VCDPA | `VCDPA 2023` | 294 | 1,505 | 81 |
+| | **Total** | | **7,437** | **45,754** | **8,639** |
 
-The cross-framework column sums to 7,546 because each mapping edge is counted once for each of
-the two frameworks it connects; there are **3,773 distinct** such edges. The relationship total
-across these 26 frameworks is therefore **49,014** = 45,241 within-framework + 3,773 cross-framework.
+The cross-framework column sums to 8,639 because each mapping edge is counted once for each of
+the two frameworks it connects; there are **4,686 distinct** such edges (3,953 between two of these
+26, and 733 to `ISO/IEC 42001:2023`). The relationship total across these 26 frameworks is
+therefore **50,440** = 45,754 within-framework + 4,686 cross-framework. DPDPA's row includes one
+node whose identifier is the lowercase `dpdpa 1.0`, with its 9 edges.
 
 ### The 64 frameworks from `New sources/`
 
@@ -388,6 +394,14 @@ The loaders use Cypher `LOAD CSV`, which executes **server-side on the Neo4j ins
 CSVs are therefore fetched over HTTPS from this repository's raw GitHub URLs, which means CSV
 changes must be committed and pushed before a loader will pick them up.
 
+**Loading a fresh instance.** Every loader merges, so the whole graph can be rebuilt by running
+the 30 per-framework loaders, then the same 30 again (a crosswalk edge is only created once both of
+its frameworks exist), then `App_new/tools/load_new_sources.py`, then the five catalogue loaders.
+Most loaders print query errors and still exit 0, so check their output for `Error executing query`.
+A full reload takes about 2 hours. [App_new/app.py](App_new/app.py) makes the driver
+send TCP keepalive probes after 30 seconds of silence: without them, a long `LOAD CSV` left the
+socket silent long enough for a home router to drop it, and the loader then waited forever.
+
 The five source catalogues have hand-written loaders of their own, each merging under its own
 anchor label. All five take `--dry-run` to report the plan and check every CSV URL without
 writing anything.
@@ -454,7 +468,7 @@ works offline and cannot break because of a CDN change.
 | Cross-framework links | Every framework pair that shares edges, ranked by weight; click to see only those two and the edges bridging them. |
 | Node inspector | Full property list for the selected node — long fields (verbatim requirement text, VSL tiers) render in full, not truncated. |
 | Cypher console | Free-text queries plus a saved-query library. Returning nodes/relationships draws them; any other shape opens the results table. |
-| Filters | Live show/hide by any of the 692 node labels and 1,030 relationship types, with counts. |
+| Filters | Live show/hide by any of the 695 node labels and 1,034 relationship types, with counts. |
 
 Canvas rendering with collision-aware labelling, so a dense framework stays readable; `Fit`,
 `Pause`, and `PNG` export sit top-right, and <kbd>⌘↵</kbd> runs the query box.
