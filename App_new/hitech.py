@@ -306,15 +306,19 @@ ON CREATE SET
 #implementation_spec
 implementation_spec = """
 LOAD CSV WITH HEADERS FROM '$file_path' AS row
-MERGE (is:ImplementationSpec {impl_id: row.impl_id,industry_standard_regulation_id: "HITECH_ACT_2009"})
+// One row uses impl_spec_id / impl_spec_name / spec_type instead of impl_id /
+// impl_name / impl_type; fall back to those so it is not merged on a null key.
+WITH row, coalesce(row.impl_id, row.impl_spec_id) AS impl_id
+WHERE impl_id IS NOT NULL
+MERGE (is:ImplementationSpec {impl_id: impl_id,industry_standard_regulation_id: "HITECH_ACT_2009"})
 ON CREATE SET
   is.impl_category = row.impl_category,
-  is.impl_name = row.impl_name,
-  is.impl_type = row.impl_type,
+  is.impl_name = coalesce(row.impl_name, row.impl_spec_name),
+  is.impl_type = coalesce(row.impl_type, row.spec_type),
   is.owner_department = row.owner_department,
   is.related_requirement = row.related_requirement,
   is.description = row.description,
-  is.regulatory_basis = row.regulatory_basis,
+  is.regulatory_basis = coalesce(row.regulatory_basis, row.regulatory_reference),
   is.applicable_entities = row.applicable_entities,
   is.implementation_scope = row.implementation_scope,
   is.technical_components = row.technical_components,

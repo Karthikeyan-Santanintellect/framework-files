@@ -43,6 +43,42 @@ def _load_dotenv():
 
 _load_dotenv()
 
+
+def _enable_fast_tcp_keepalive():
+    """Make the driver's TCP keepalive probe after 30s of silence, not the OS default.
+
+    The driver sets SO_KEEPALIVE, but macOS waits 2 hours before the first probe.
+    A long LOAD CSV / MERGE keeps the socket silent for minutes, a home router or
+    NAT drops the idle mapping, the server's reply never arrives, and the loader
+    hangs forever on the read. Probing every 15s keeps the mapping alive.
+    """
+    import socket
+
+    if getattr(socket.socket, "_fast_keepalive", False):
+        return
+    orig_connect = socket.socket.connect
+
+    def connect(self, address):
+        if self.family in (socket.AF_INET, socket.AF_INET6) and self.type == socket.SOCK_STREAM:
+            for opt, val in (("TCP_KEEPALIVE", 30), ("TCP_KEEPIDLE", 30),
+                             ("TCP_KEEPINTVL", 15), ("TCP_KEEPCNT", 8)):
+                if hasattr(socket, opt):
+                    try:
+                        self.setsockopt(socket.IPPROTO_TCP, getattr(socket, opt), val)
+                    except OSError:
+                        pass
+            try:
+                self.setsockopt(socket.SOL_SOCKET, socket.SO_KEEPALIVE, 1)
+            except OSError:
+                pass
+        return orig_connect(self, address)
+
+    socket.socket.connect = connect
+    socket.socket._fast_keepalive = True
+
+
+_enable_fast_tcp_keepalive()
+
 # Connection details are read from the environment (.env). The literals below are
 # only fallbacks so existing runs keep working if the .env is missing a value.
 URL = os.getenv("NEO4J_URI") or "neo4j+ssc://20ec6dbd.databases.neo4j.io"
@@ -58,6 +94,11 @@ class Neo4jConnect:
             URL,
             auth=(USER, PASSWORD),
             notifications_disabled_categories=['UNRECOGNIZED'],
+            # Aura silently drops idle connections; without these a loader can
+            # reuse a dead pooled socket and hang forever on the read.
+            liveness_check_timeout=30,
+            max_connection_lifetime=1800,
+            connection_timeout=30,
         )
 
     def _session(self):
