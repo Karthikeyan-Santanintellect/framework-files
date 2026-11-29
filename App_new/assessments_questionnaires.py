@@ -3,8 +3,11 @@
 Source folder : Assessments and Questionnaires/  (repo root, not `New sources/`)
 Source        : the three DTOP-OLD assessment banks — see the folder README.
 
-Graph shape   : 13 node labels, 16 relationship types
-Expected size : 1,841 nodes / 8,484 relationships
+Graph shape   : 12 node labels, 15 relationship types
+Expected size : 4,915 nodes / 11,625 relationships
+                (3 assessments: HIPAA SRA 125 questions, Expert Questionnaire
+                1,270 statements in 10 domains, Maturity 1,931 statements in
+                9 domains)
 
 Hand-written, like `dtop_sources.py` and `enterprise_sources.py`, and merged
 under its own anchor label `:AssessmentNode` with an `:AssessmentCatalog` root.
@@ -16,9 +19,9 @@ being deleted.
 It carries `framework_id`, which is what the graph explorer coalesces over, so
 Assessments and Questionnaires appears there alongside the other catalogues.
 
-The 29 node/relationship statements are built from compact specs below rather
+The 27 node/relationship statements are built from compact specs below rather
 than spelled out one by one, so a column can only be loaded one way. Integer
-and boolean columns are cast; everything else loads as a string.
+columns are cast; everything else loads as a string.
 
     python App_new/assessments_questionnaires.py --dry-run   # validate only
     python App_new/assessments_questionnaires.py             # load into Neo4j
@@ -37,14 +40,11 @@ ANCHOR = 'AssessmentNode'
 
 INT_COLS = {"item_count", "vulnerability_count", "ordinal", "option_count",
             "statement_count", "question_count", "threat_count"}
-BOOL_COLS = {"in_md", "in_csv"}
 
 
 def _val(col: str) -> str:
     if col in INT_COLS:
         return f"toInteger(row.{col})"
-    if col in BOOL_COLS:
-        return f"toBoolean(row.{col})"
     return f"row.{col}"
 
 
@@ -82,9 +82,10 @@ NODES = [
      ["name", "framework", "kind", "item_count", "vulnerability_count", "ui",
       "routes", "notes", "source_document"], 3),
     ("DataSource", "nodes_DataSource.csv", "datasource_id",
-     ["path", "format", "note", "source_document"], 16),
+     ["path", "format", "note", "source_document"], 14),
     ("Section", "nodes_Section.csv", "section_id",
-     ["label", "title", "question_count", "vulnerability_count", "source_document"], 7),
+     ["name", "label", "title", "question_count", "vulnerability_count",
+      "source_document"], 7),
     ("Question", "nodes_Question.csv", "question_id",
      ["label", "section_id", "text", "option_count", "source_document"], 125),
     ("AnswerOption", "nodes_AnswerOption.csv", "answeroption_id",
@@ -96,14 +97,14 @@ NODES = [
     ("ReferencedFramework", "nodes_ReferencedFramework.csv", "referencedframework_id",
      ["name", "description", "source_document"], 4),
     ("Domain", "nodes_Domain.csv", "domain_id",
-     ["name", "domain_kind", "statement_count", "source_document"], 14),
+     ["name", "code", "domain_kind", "statement_count", "agent", "route",
+      "source_path", "source_document"], 19),
     ("Statement", "nodes_Statement.csv", "statement_id_key",
-     ["assessment", "statement_id", "description", "subcategory", "domain",
-      "subject_tags", "in_md", "in_csv", "source_document"], 773),
+     ["assessment", "statement_id", "description", "subcategory", "framework",
+      "domain", "mapped_domains", "function", "options", "recommended_option",
+      "source_document"], 3201),
     ("Subcategory", "nodes_Subcategory.csv", "subcategory_id",
-     ["path", "source_document"], 110),
-    ("SubjectTag", "nodes_SubjectTag.csv", "subjecttag_id",
-     ["tag", "source_document"], 106),
+     ["path", "framework", "source_document"], 859),
     ("SupersededText", "nodes_SupersededText.csv", "supersededtext_id",
      ["label", "section_id", "text", "source_document"], 11),
 ]
@@ -117,13 +118,12 @@ RELS = [
     ("HAS_VULNERABILITY", "rels_HAS_VULNERABILITY.csv", [], 40),
     ("HAS_THREAT", "rels_HAS_THREAT.csv", [], 206),
     ("CITES", "rels_CITES.csv", ["citation"], 1936),
-    ("HAS_DOMAIN", "rels_HAS_DOMAIN.csv", [], 14),
-    ("HAS_STATEMENT", "rels_HAS_STATEMENT.csv", [], 773),
-    ("IN_SUBCATEGORY", "rels_IN_SUBCATEGORY.csv", [], 773),
-    ("TAGGED", "rels_TAGGED.csv", [], 3334),
-    ("ALSO_IN", "rels_ALSO_IN.csv", ["statement_id"], 315),
-    ("SOURCED_FROM", "rels_SOURCED_FROM.csv", [], 14),
-    ("SUPERSEDES", "rels_SUPERSEDES.csv", [], 2),
+    ("HAS_DOMAIN", "rels_HAS_DOMAIN.csv", [], 19),
+    ("HAS_STATEMENT", "rels_HAS_STATEMENT.csv", [], 3201),
+    ("IN_SUBCATEGORY", "rels_IN_SUBCATEGORY.csv", [], 3201),
+    ("ALSO_IN", "rels_ALSO_IN.csv", ["statement_id"], 1931),
+    ("SOURCED_FROM", "rels_SOURCED_FROM.csv", [], 11),
+    ("SUPERSEDES", "rels_SUPERSEDES.csv", [], 3),
     ("HAD_PRIOR_TEXT", "rels_HAD_PRIOR_TEXT.csv", [], 11),
     ("FROM_SOURCE", "rels_FROM_SOURCE.csv", [], 11),
 ]
@@ -137,8 +137,8 @@ framework = f"""
 MERGE (f:AssessmentCatalog {{framework_id: '{FID}'}})
 SET f.name = 'Assessments and Questionnaires',
     f.folder = 'Assessments and Questionnaires',
-    f.source_document = 'DTOP-OLD assessment banks (SRA, CRI Expert Questionnaire, Maturity)',
-    f.description = 'Three DTOP-OLD assessments: HIPAA SRA, CRI Profile v2.1 Expert Questionnaire, and the 6-domain Maturity Assessment.',
+    f.source_document = 'DTOP-OLD assessment banks (SRA, Expert Questionnaire, Maturity)',
+    f.description = 'Three DTOP-OLD assessments: HIPAA SRA, the CPRM Expert Questionnaire (CRI Profile v2.2 + 8 frameworks), and the 9-domain Maturity Assessment.',
     f.status = 'extracted';
 """
 
@@ -154,7 +154,7 @@ LOADER = Loader(
     name='Assessments and Questionnaires',
     folder=FOLDER,
     jurisdiction='n/a',
-    source_document='DTOP-OLD assessment banks (SRA, CRI Expert Questionnaire, Maturity)',
+    source_document='DTOP-OLD assessment banks (SRA, Expert Questionnaire, Maturity)',
     constraint_cypher=constraint,
     framework_cypher=framework,
     root_cypher=roots,
