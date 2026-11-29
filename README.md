@@ -215,8 +215,8 @@ internal schema: [DTOP Sources](DTOP%20Sources/),
 | DTOP Catalogs | `DTOP_CATALOGS` | `:DTOPCatalogNode` | 2,893 | 7,053 | 7 | 6 |
 | GOLDEN TEMPLATES | `GOLDEN_TEMPLATES` | `:GoldenTemplateNode` | 554 | 1,075 | 6 | 4 |
 | Enterprise Sources | `ENTERPRISE_SOURCES` | `:EnterpriseNode` | 172 | 181 | 3 | 2 |
-| Assessments and Questionnaires | `ASSESSMENTS_QUESTIONNAIRES` | `:AssessmentNode` | 1,841 | 8,484 | 13 | 16 |
-| | **Total** | | **5,480** | **16,820** | | |
+| Assessments and Questionnaires | `ASSESSMENTS_QUESTIONNAIRES` | `:AssessmentNode` | 4,915 | 11,625 | 12 | 15 |
+| | **Total** | | **8,554** | **19,961** | | |
 
 Node counts exclude each catalogue's single root node. The relationship counts
 are internal to each catalogue; none of the five links to any other catalogue or
@@ -373,7 +373,7 @@ files inside the DTOP-OLD project rather than from an external standard.
 | DTOP Catalogs | `client/src/assets/docs/knowledgeRepository/graph/DtopCatalogs/risk-catalog.json` · `client/src/assets/docs/knowledgeRepository/graph/DtopCatalogs/control-catalog.json` |
 | GOLDEN TEMPLATES | `client/src/assets/docs/knowledgeRepository/info/templateSources.json` (the 31 templates it indexes live under `server/services/policyPersonalizer/templates/`) |
 | Enterprise Sources | `client/src/assets/docs/knowledgeRepository/info/enterpriseSources.json` |
-| Assessments and Questionnaires | `client/src/data/sraFullData.json` (canonical HIPAA SRA, with the older `sraQuestionsData.json` and the `sraVulnerabilitiesData.json` stub) · `client/src/data/cri_statements.json` (CRI Profile v2.1 Expert Questionnaire) · `server/services/agentsV5/llmAssessment/statments/{IdP,XDR,SIEM,HRIS,CSP,DGP}.md` with the `server/services/agentsV5/catalog/*.csv` copies (6-domain Maturity Assessment) |
+| Assessments and Questionnaires | `client/src/data/sraFullData.json` (canonical HIPAA SRA, with the older `sraQuestionsData.json` and the `sraVulnerabilitiesData.json` stub) · `client/src/data/cprm_statements.json` (Expert Questionnaire: 1,270 statements, CRI Profile v2.2 + 8 frameworks; its superseded CRI-only subset `cri_statements.json` is kept as history) · `server/services/agents/domains/assessments/llmAssessment/statments/{IAM,INS,APS,CPS,CDR,DPP,TPR,PPS,AIS}-*.md` (9-domain Maturity Assessment, one bank per `maturityAssessment` domain agent) |
 
 All paths are relative to the DTOP-OLD project root.
 
