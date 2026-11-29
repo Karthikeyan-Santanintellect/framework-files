@@ -1,3 +1,4 @@
 source_id,target_id,rel_type,source_document
 src_srafulldata,src_sraquestionsdata,SUPERSEDES,DTOP-OLD
 src_srafulldata,src_sravulnerabilitiesdata,SUPERSEDES,DTOP-OLD
+src_cprm_statements,src_cri_statements,SUPERSEDES,DTOP-OLD

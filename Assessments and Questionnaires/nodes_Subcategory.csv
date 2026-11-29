@@ -1,111 +1,860 @@
-subcategory_id,path,source_document
-sub_dab22fa42a,"PROTECT / Identity Management, Authentication, and Access Control / Access Authorizations",DTOP-OLD
-sub_831f74b0aa,PROTECT / Platform Security / Configuration Management,DTOP-OLD
-sub_8dd02410a5,PROTECT / Platform Security / Software Maintenance & Replacement,DTOP-OLD
-sub_c8339ce76b,PROTECT / Platform Security / Secure Systems Development Practices,DTOP-OLD
-sub_e8f6721576,PROTECT / Technology Infrastructure Resilience / Logical Access Protections,DTOP-OLD
-sub_83b5330459,PROTECT / Technology Infrastructure Resilience / Resilience Measures,DTOP-OLD
-sub_55846b2287,PROTECT / Technology Infrastructure Resilience / Capacity Management,DTOP-OLD
-sub_7fd7c5f485,RECOVER / Incident Recovery Plan Execution / Recovery Action Performance,DTOP-OLD
-sub_130f9035fa,"PROTECT / Identity Management, Authentication, and Access Control / Physical Access",DTOP-OLD
-sub_4ecd718c07,PROTECT / Data Security / Data Backup,DTOP-OLD
-sub_a026c99689,RECOVER / Incident Recovery Plan Execution / Asset Integrity Restoration,DTOP-OLD
-sub_33667b16c7,"PROTECT / Identity Management, Authentication, and Access Control / Identity & Credential Management",DTOP-OLD
-sub_e84155d045,"PROTECT / Identity Management, Authentication, and Access Control / Identity Binding to Credentials",DTOP-OLD
-sub_03f0aa18a4,"PROTECT / Identity Management, Authentication, and Access Control / Authentication",DTOP-OLD
-sub_aebe267edd,"PROTECT / Identity Management, Authentication, and Access Control / Identity Assertions",DTOP-OLD
-sub_35c6f1bb22,PROTECT / Data Security / Protection of Data at Rest,DTOP-OLD
-sub_a26ceebacd,PROTECT / Data Security / Protection of Data in Transit,DTOP-OLD
-sub_515f6d9faf,PROTECT / Data Security / Protection of Data in Use,DTOP-OLD
-sub_14a9fa097d,PROTECT / Platform Security / Hardware Maintenance,DTOP-OLD
-sub_c736e5c670,RECOVER / Incident Recovery Communication / Recovery Activity Communication,DTOP-OLD
-sub_5375281f17,PROTECT / Awareness and Training / User Awareness & Training,DTOP-OLD
-sub_b45fe795c7,PROTECT / Technology Infrastructure Resilience / Environmental Threat Protections,DTOP-OLD
-sub_666ea05c8c,RECOVER / Incident Recovery Plan Execution / Recovery Plan Execution,DTOP-OLD
-sub_d4715a473a,RECOVER / Incident Recovery Plan Execution / Backup & Restoration Asset Integrity,DTOP-OLD
-sub_8b8e411bf4,RECOVER / Incident Recovery Plan Execution / Post-Incident Operational Norms,DTOP-OLD
-sub_058601ecc5,PROTECT / Platform Security / Log Record Generation,DTOP-OLD
-sub_5b9cb656a5,PROTECT / Awareness and Training / Specialized Role Awareness & Training,DTOP-OLD
-sub_402553ffdd,RECOVER / Incident Recovery Communication / Public Information Sharing,DTOP-OLD
-sub_166ea82a42,PROTECT / Platform Security / Unauthorized Software Installation & Execution,DTOP-OLD
-sub_6f2b7b0b7d,RECOVER / Incident Recovery Plan Execution / End-of-Incident Determination,DTOP-OLD
-sub_d25048e4a9,"PROTECT / Platform Security / Technology Operations, Service, & Support",DTOP-OLD
-sub_836dcca166,IDENTIFY / Risk Assessment / Risk Response Determination,DTOP-OLD
-sub_1c1763a191,IDENTIFY / Risk Assessment / Change & Exception Management,DTOP-OLD
-sub_ea0688ee5b,IDENTIFY / Improvement / Plans Affecting Operatons,DTOP-OLD
-sub_522171d0e9,IDENTIFY / Asset Management / Hardware Inventory,DTOP-OLD
-sub_0e57bf11a9,"IDENTIFY / Asset Management / Software, Services, & Systems Inventory",DTOP-OLD
-sub_3cd77600b8,IDENTIFY / Asset Management / Supplier Services Inventory,DTOP-OLD
-sub_daa6162440,IDENTIFY / Asset Management / Asset Protection Prioritization,DTOP-OLD
-sub_150973e769,IDENTIFY / Asset Management / Network Communications & Data Flows,DTOP-OLD
-sub_663f847c0f,IDENTIFY / Asset Management / Data & Metadata Inventory,DTOP-OLD
-sub_a0f434f8c1,IDENTIFY / Asset Management / Asset Life Cycle Management,DTOP-OLD
-sub_8e50432f0b,IDENTIFY / Risk Assessment / Asset Vulnerability Identification,DTOP-OLD
-sub_a4963395ab,IDENTIFY / Risk Assessment / Impact & Likelihood Analysis,DTOP-OLD
-sub_09ea68b1f0,IDENTIFY / Risk Assessment / Risk Exposure Determination & Prioritization,DTOP-OLD
-sub_de777d8c35,IDENTIFY / Improvement / Tests & Exercises,DTOP-OLD
-sub_fe694ac1e3,IDENTIFY / Risk Assessment / Information Sharing Forums,DTOP-OLD
-sub_d44f86dac9,IDENTIFY / Improvement / Plans Affecting Operations,DTOP-OLD
-sub_dc6244c9ba,IDENTIFY / Improvement / Continuous Improvements Evaluation,DTOP-OLD
-sub_4bef7787cf,IDENTIFY / Improvement / Improvements from Lessons Learned,DTOP-OLD
-sub_7812869657,IDENTIFY / Risk Assessment / Vulnerability Disclosure Response,DTOP-OLD
-sub_518536a195,IDENTIFY / Risk Assessment / Threat Identification,DTOP-OLD
-sub_79f5227d88,DETECT / Continuous Monitoring / Service Provider Monitoring,DTOP-OLD
-sub_c4eb43c9d5,"DETECT / Continuous Monitoring / Hardware, Software, & Data Monitoring",DTOP-OLD
-sub_d695c9d08f,DETECT / Adverse Event Analysis / Event Information Correlation,DTOP-OLD
-sub_d30a268ef9,DETECT / Continuous Monitoring / Personnel Activity Monitoring,DTOP-OLD
-sub_2f3c919a0f,DETECT / Continuous Monitoring / Network Monitoring,DTOP-OLD
-sub_dcefb4131d,DETECT / Continuous Monitoring / Physical Environment Monitoring,DTOP-OLD
-sub_ff70d30006,DETECT / Adverse Event Analysis / Potentially Adverse Event Analysis,DTOP-OLD
-sub_720b76aadc,RESPOND / Incident Management / Incident Categorization & Prioritization,DTOP-OLD
-sub_f90ec92c11,RESPOND / Incident Response Reporting and Communication / Stakeholder Incident Information Sharing,DTOP-OLD
-sub_54040abaee,RESPOND / Incident Mitigation / Incident Eradication,DTOP-OLD
-sub_78fe6bf457,DETECT / Adverse Event Analysis / Impact & Scope Determination,DTOP-OLD
-sub_b76b401dd6,DETECT / Adverse Event Analysis / Contextual Analysis,DTOP-OLD
-sub_fb0f305875,RESPOND / Incident Management / Response Plan Execution,DTOP-OLD
-sub_91a0817574,RESPOND / Incident Analysis / Incident Analysis & Root Cause Determination,DTOP-OLD
-sub_97744543de,RESPOND / Incident Analysis / Investigation Documentation,DTOP-OLD
-sub_2f2c96a220,RESPOND / Incident Analysis / Incident Data Collection & Preservation,DTOP-OLD
-sub_048c167e14,DETECT / Adverse Event Analysis / Event Information Sharing,DTOP-OLD
-sub_393bfc5f8d,DETECT / Adverse Event Analysis / Incident Declaration,DTOP-OLD
-sub_0e5c67e000,RESPOND / Incident Management / Incident Triage & Validation,DTOP-OLD
-sub_f7358164aa,RESPOND / Incident Management / Incident Escalation,DTOP-OLD
-sub_b47445f942,RESPOND / Incident Management / Recovery Initiation,DTOP-OLD
-sub_3a390c8b5c,RESPOND / Incident Analysis / Incident Magnitude Determination,DTOP-OLD
-sub_1b3985c020,RESPOND / Incident Response Reporting and Communication / Stakeholder Incident Notification,DTOP-OLD
-sub_19b40dcdf8,RESPOND / Incident Mitigation / Incident Containment,DTOP-OLD
-sub_e974df7fcd,"GOVERN / Roles, Responsibilities, and Authorities / Human Resource Practices",DTOP-OLD
-sub_124d504d9c,GOVERN / Organizational Context / Organizational Mission,DTOP-OLD
-sub_eeb7db8d6b,GOVERN / Organizational Context / Stakeholder Service Expectations,DTOP-OLD
-sub_e4951aa7fa,GOVERN / Organizational Context / Organizational Service Dependencies,DTOP-OLD
-sub_5c8860694e,GOVERN / Risk Management Strategy  / Technology Assimilation & Implementations,DTOP-OLD
-sub_806cdbee90,GOVERN / Risk Management Strategy  / Business Continuity & Resilience Risk Management,DTOP-OLD
-sub_4ea306fb5b,"GOVERN / Roles, Responsibilities, and Authorities / Risk Management Roles & Responsibilities",DTOP-OLD
-sub_267748d877,GOVERN / Independent Audit Function / Independent Audit Compliance Assessment,DTOP-OLD
-sub_07088fece7,GOVERN / Independent Audit Function / Independent Audit Procedures,DTOP-OLD
-sub_04969277fb,GOVERN / Independent Audit Function / Independent Audit Reporting,DTOP-OLD
-sub_e9cbbdc0e1,"GOVERN / Organizational Context / Legal, Regulatory, & Contractual Requirements",DTOP-OLD
-sub_1bbf8e7526,GOVERN / Risk Management Strategy / Risk Management Objectives Agreement,DTOP-OLD
-sub_99b7def2fb,GOVERN / Risk Management Strategy / Risk Appetite & Risk Tolerance Statements,DTOP-OLD
-sub_17e5c7340a,GOVERN / Risk Management Strategy / Risk Response Strategic Direction,DTOP-OLD
-sub_00f82e92f6,"GOVERN / Roles, Responsibilities, and Authorities / Organizational Leadership Responsibility",DTOP-OLD
-sub_603dab7350,"GOVERN / Policies, Processes, and Procedures / Establishment of Policies & Procedures",DTOP-OLD
-sub_7728f297b4,GOVERN / Oversight / Risk Management Strategy Outcomes Review,DTOP-OLD
-sub_e198d54900,GOVERN / Oversight / Risk Management Performance Measurement,DTOP-OLD
-sub_a07818d703,GOVERN / Independent Risk Management Function / Independent Risk Management Function,DTOP-OLD
-sub_279d59976e,GOVERN / Independent Risk Management Function / Independent Risk Management Reporting,DTOP-OLD
-sub_adff4816ea,GOVERN / Organizational Context / Stakeholder Risk Management Expectations,DTOP-OLD
-sub_8cd58b6604,GOVERN / Supply Chain Risk Management / Supply Chain Risk Management Program,DTOP-OLD
-sub_82be534ddd,GOVERN / Supply Chain Risk Management / Third Party Incident Management Integration,DTOP-OLD
-sub_867e916580,"GOVERN / Roles, Responsibilities, and Authorities / Resource Adequacy",DTOP-OLD
-sub_d92af53917,GOVERN / Risk Management Strategy / Lines of Communication,DTOP-OLD
-sub_50d657c596,GOVERN / Supply Chain Risk Management / Third Party Roles & Responsibilities,DTOP-OLD
-sub_40b41a2499,GOVERN / Supply Chain Risk Management / Supply Chain Security Practice Integration,DTOP-OLD
-sub_875424eb59,GOVERN / Supply Chain Risk Management / Supplier Identification & Prioritization,DTOP-OLD
-sub_b31e118be9,GOVERN / Risk Management Strategy / Strategic Opportunities,DTOP-OLD
-sub_f5fd26e0bf,GOVERN / Risk Management Strategy / Enterprise Risk Integration,DTOP-OLD
-sub_b646375156,GOVERN / Risk Management Strategy / Standardized Risk Management Method,DTOP-OLD
-sub_3cff63c563,GOVERN / Oversight / Risk Management Strategy Review & Adjustment,DTOP-OLD
-sub_cd9c669381,GOVERN / Independent Risk Management Function / Independent Risk Management Evaluation,DTOP-OLD
-sub_32ddb1de58,GOVERN / Supply Chain Risk Management / Supply Chain Risk Management Integration,DTOP-OLD
-sub_62824a4eb0,"GOVERN / Policies, Processes, and Procedures / Policy & Procedure Review & Update",DTOP-OLD
+subcategory_id,path,framework,source_document
+sub_e8a81b5186,"GOVERN / Roles, Responsibilities, and Authorities / Human Resource Practices",CRI Profile v2.2,DTOP-OLD
+sub_9a320c1461,IDENTIFY / Asset Management / Network Communications & Data Flows,CRI Profile v2.2,DTOP-OLD
+sub_42e4675d24,IDENTIFY / Asset Management / Asset Life Cycle Management,CRI Profile v2.2,DTOP-OLD
+sub_28daa73d11,"PROTECT / Identity Management, Authentication, and Access Control / Identity & Credential Management",CRI Profile v2.2,DTOP-OLD
+sub_2f4dbaaf23,"PROTECT / Identity Management, Authentication, and Access Control / Identity Binding to Credentials",CRI Profile v2.2,DTOP-OLD
+sub_7269976826,"PROTECT / Identity Management, Authentication, and Access Control / Authentication",CRI Profile v2.2,DTOP-OLD
+sub_aaf945861b,"PROTECT / Identity Management, Authentication, and Access Control / Identity Assertions",CRI Profile v2.2,DTOP-OLD
+sub_5989b5f69b,"PROTECT / Identity Management, Authentication, and Access Control / Access Authorizations",CRI Profile v2.2,DTOP-OLD
+sub_9fb0b3f899,DETECT / Continuous Monitoring / Personnel Activity Monitoring,CRI Profile v2.2,DTOP-OLD
+sub_3ee0f4d6ea,GOVERN / Organizational Context / Organizational Mission,CRI Profile v2.2,DTOP-OLD
+sub_2024e7f073,GOVERN / Risk Management Strategy  / Technology Assimilation & Implementations,CRI Profile v2.2,DTOP-OLD
+sub_dc5cbb9629,GOVERN / Risk Management Strategy  / Business Continuity & Resilience Risk Management,CRI Profile v2.2,DTOP-OLD
+sub_6a3122642d,"GOVERN / Roles, Responsibilities, and Authorities / Risk Management Roles & Responsibilities",CRI Profile v2.2,DTOP-OLD
+sub_07237f5611,IDENTIFY / Asset Management / Asset Protection Prioritization,CRI Profile v2.2,DTOP-OLD
+sub_58042517a7,IDENTIFY / Improvement / Plans Affecting Operatons,CRI Profile v2.2,DTOP-OLD
+sub_2e8c83d4ea,IDENTIFY / Risk Assessment / Asset Vulnerability Identification,CRI Profile v2.2,DTOP-OLD
+sub_12f0f57be0,IDENTIFY / Risk Assessment / Risk Response Determination,CRI Profile v2.2,DTOP-OLD
+sub_bdd1f9dfa0,PROTECT / Technology Infrastructure Resilience / Logical Access Protections,CRI Profile v2.2,DTOP-OLD
+sub_b5a0cf7e2c,PROTECT / Technology Infrastructure Resilience / Capacity Management,CRI Profile v2.2,DTOP-OLD
+sub_1375412078,DETECT / Adverse Event Analysis / Potentially Adverse Event Analysis,CRI Profile v2.2,DTOP-OLD
+sub_a3636d4236,DETECT / Continuous Monitoring / Network Monitoring,CRI Profile v2.2,DTOP-OLD
+sub_06aa5327f4,"DETECT / Continuous Monitoring / Hardware, Software, & Data Monitoring",CRI Profile v2.2,DTOP-OLD
+sub_320ce5e4a6,RESPOND / Incident Analysis / Investigation Documentation,CRI Profile v2.2,DTOP-OLD
+sub_e7a66b96fb,RESPOND / Incident Mitigation / Incident Eradication,CRI Profile v2.2,DTOP-OLD
+sub_c07369fc2c,IDENTIFY / Risk Assessment / Change & Exception Management,CRI Profile v2.2,DTOP-OLD
+sub_4be77de153,PROTECT / Platform Security / Secure Systems Development Practices,CRI Profile v2.2,DTOP-OLD
+sub_94bb891695,DETECT / Continuous Monitoring / Service Provider Monitoring,CRI Profile v2.2,DTOP-OLD
+sub_25e0d77109,EXTEND / Procurement Planning and Due Diligence / Product & Service Due Diligence,CRI Profile v2.2,DTOP-OLD
+sub_723dea46da,"IDENTIFY / Asset Management / Software, Services, & Systems Inventory",CRI Profile v2.2,DTOP-OLD
+sub_daca5eb63a,IDENTIFY / Risk Assessment / Vulnerability Disclosure Response,CRI Profile v2.2,DTOP-OLD
+sub_df50572613,PROTECT / Platform Security / Configuration Management,CRI Profile v2.2,DTOP-OLD
+sub_178f351a8b,PROTECT / Platform Security / Software Maintenance & Replacement,CRI Profile v2.2,DTOP-OLD
+sub_502eb6d1a5,PROTECT / Platform Security / Log Record Generation,CRI Profile v2.2,DTOP-OLD
+sub_b7fb19a68e,PROTECT / Platform Security / Unauthorized Software Installation & Execution,CRI Profile v2.2,DTOP-OLD
+sub_f0b87fa808,"PROTECT / Platform Security / Technology Operations, Service, & Support",CRI Profile v2.2,DTOP-OLD
+sub_1ff35ac572,DETECT / Adverse Event Analysis / Event Information Correlation,CRI Profile v2.2,DTOP-OLD
+sub_07e2429965,GOVERN / Independent Risk Management Function / Independent Risk Management Function,CRI Profile v2.2,DTOP-OLD
+sub_63a20a6fb4,GOVERN / Independent Risk Management Function / Independent Risk Management Evaluation,CRI Profile v2.2,DTOP-OLD
+sub_93abe1fcd1,GOVERN / Organizational Context / Stakeholder Risk Management Expectations,CRI Profile v2.2,DTOP-OLD
+sub_3a703da7a8,GOVERN / Organizational Context / Stakeholder Service Expectations,CRI Profile v2.2,DTOP-OLD
+sub_3fdac6fcf1,GOVERN / Oversight / Risk Management Strategy Review & Adjustment,CRI Profile v2.2,DTOP-OLD
+sub_ba624ae24d,GOVERN / Oversight / Risk Management Performance Measurement,CRI Profile v2.2,DTOP-OLD
+sub_fa6034273a,"GOVERN / Policies, Processes, and Procedures / Establishment of Policies & Procedures",CRI Profile v2.2,DTOP-OLD
+sub_ba678a310d,GOVERN / Risk Management Strategy / Risk Appetite & Risk Tolerance Statements,CRI Profile v2.2,DTOP-OLD
+sub_6197a0087e,GOVERN / Risk Management Strategy / Enterprise Risk Integration,CRI Profile v2.2,DTOP-OLD
+sub_67d45d883c,GOVERN / Risk Management Strategy / Standardized Risk Management Method,CRI Profile v2.2,DTOP-OLD
+sub_9e29a0eff6,"GOVERN / Roles, Responsibilities, and Authorities / Organizational Leadership Responsibility",CRI Profile v2.2,DTOP-OLD
+sub_963ef31868,IDENTIFY / Improvement / Continuous Improvements Evaluation,CRI Profile v2.2,DTOP-OLD
+sub_db97087aa8,IDENTIFY / Improvement / Tests & Exercises,CRI Profile v2.2,DTOP-OLD
+sub_d1682c9c0d,IDENTIFY / Improvement / Improvements from Lessons Learned,CRI Profile v2.2,DTOP-OLD
+sub_db4e552a4f,IDENTIFY / Improvement / Plans Affecting Operations,CRI Profile v2.2,DTOP-OLD
+sub_5b7b3befca,IDENTIFY / Risk Assessment / Information Sharing Forums,CRI Profile v2.2,DTOP-OLD
+sub_b588dd2637,IDENTIFY / Risk Assessment / Threat Identification,CRI Profile v2.2,DTOP-OLD
+sub_43626a0635,IDENTIFY / Risk Assessment / Impact & Likelihood Analysis,CRI Profile v2.2,DTOP-OLD
+sub_c29e0406ad,IDENTIFY / Risk Assessment / Risk Exposure Determination & Prioritization,CRI Profile v2.2,DTOP-OLD
+sub_ff1631d7a1,PROTECT / Technology Infrastructure Resilience / Resilience Measures,CRI Profile v2.2,DTOP-OLD
+sub_39dc1a6db4,DETECT / Adverse Event Analysis / Impact & Scope Determination,CRI Profile v2.2,DTOP-OLD
+sub_d5a5b74e71,DETECT / Adverse Event Analysis / Event Information Sharing,CRI Profile v2.2,DTOP-OLD
+sub_a191a083d9,DETECT / Adverse Event Analysis / Contextual Analysis,CRI Profile v2.2,DTOP-OLD
+sub_a8c21ff444,DETECT / Adverse Event Analysis / Incident Declaration,CRI Profile v2.2,DTOP-OLD
+sub_1e499e3a74,RESPOND / Incident Analysis / Incident Analysis & Root Cause Determination,CRI Profile v2.2,DTOP-OLD
+sub_55535fad69,RESPOND / Incident Analysis / Incident Data Collection & Preservation,CRI Profile v2.2,DTOP-OLD
+sub_340d3b74a9,RESPOND / Incident Analysis / Incident Magnitude Determination,CRI Profile v2.2,DTOP-OLD
+sub_a31afa300b,RESPOND / Incident Response Reporting and Communication / Stakeholder Incident Notification,CRI Profile v2.2,DTOP-OLD
+sub_097280133d,RESPOND / Incident Response Reporting and Communication / Stakeholder Incident Information Sharing,CRI Profile v2.2,DTOP-OLD
+sub_0a90edad2c,RESPOND / Incident Management / Response Plan Execution,CRI Profile v2.2,DTOP-OLD
+sub_1daa3aacf8,RESPOND / Incident Management / Incident Triage & Validation,CRI Profile v2.2,DTOP-OLD
+sub_4b039e4ff2,RESPOND / Incident Management / Incident Categorization & Prioritization,CRI Profile v2.2,DTOP-OLD
+sub_6c89f71341,RESPOND / Incident Management / Incident Escalation,CRI Profile v2.2,DTOP-OLD
+sub_5dadb2fd11,RESPOND / Incident Management / Recovery Initiation,CRI Profile v2.2,DTOP-OLD
+sub_fef813eb98,RECOVER / Incident Recovery Communication / Recovery Activity Communication,CRI Profile v2.2,DTOP-OLD
+sub_2ce3967f98,RECOVER / Incident Recovery Communication / Public Information Sharing,CRI Profile v2.2,DTOP-OLD
+sub_451bd118eb,RECOVER / Incident Recovery Plan Execution / Recovery Plan Execution,CRI Profile v2.2,DTOP-OLD
+sub_6c588deb64,RECOVER / Incident Recovery Plan Execution / Recovery Action Performance,CRI Profile v2.2,DTOP-OLD
+sub_52679da443,RECOVER / Incident Recovery Plan Execution / Backup & Restoration Asset Integrity,CRI Profile v2.2,DTOP-OLD
+sub_f43c966f0b,RECOVER / Incident Recovery Plan Execution / Post-Incident Operational Norms,CRI Profile v2.2,DTOP-OLD
+sub_f4d1ac86cd,RECOVER / Incident Recovery Plan Execution / Asset Integrity Restoration,CRI Profile v2.2,DTOP-OLD
+sub_a71ddfd323,RECOVER / Incident Recovery Plan Execution / End-of-Incident Determination,CRI Profile v2.2,DTOP-OLD
+sub_ae5fef8430,"GOVERN / Organizational Context / Legal, Regulatory, & Contractual Requirements",CRI Profile v2.2,DTOP-OLD
+sub_d3f93d640a,GOVERN / Organizational Context / Organizational Service Dependencies,CRI Profile v2.2,DTOP-OLD
+sub_3fd31da12b,GOVERN / Risk Management Strategy / Risk Management Objectives Agreement,CRI Profile v2.2,DTOP-OLD
+sub_b550468ac1,IDENTIFY / Asset Management / Supplier Services Inventory,CRI Profile v2.2,DTOP-OLD
+sub_2fd7d0eb3d,PROTECT / Data Security / Protection of Data at Rest,CRI Profile v2.2,DTOP-OLD
+sub_3c45f10603,PROTECT / Data Security / Protection of Data in Transit,CRI Profile v2.2,DTOP-OLD
+sub_3225500e39,PROTECT / Data Security / Protection of Data in Use,CRI Profile v2.2,DTOP-OLD
+sub_b229ee0d26,PROTECT / Data Security / Data Backup,CRI Profile v2.2,DTOP-OLD
+sub_eaf8b42abc,GOVERN / Independent Audit Function / Independent Audit Compliance Assessment,CRI Profile v2.2,DTOP-OLD
+sub_6ee74aa4c3,GOVERN / Risk Management Strategy / Lines of Communication,CRI Profile v2.2,DTOP-OLD
+sub_0c5644d47f,GOVERN / Supply Chain Risk Management / Supply Chain Risk Management Program,CRI Profile v2.2,DTOP-OLD
+sub_7e6156eb3c,GOVERN / Supply Chain Risk Management / Third Party Roles & Responsibilities,CRI Profile v2.2,DTOP-OLD
+sub_d537cd9df2,GOVERN / Supply Chain Risk Management / Supply Chain Risk Management Integration,CRI Profile v2.2,DTOP-OLD
+sub_a36e28c78a,GOVERN / Supply Chain Risk Management / Supplier Identification & Prioritization,CRI Profile v2.2,DTOP-OLD
+sub_b707ba8e7b,GOVERN / Supply Chain Risk Management / Third Party Incident Management Integration,CRI Profile v2.2,DTOP-OLD
+sub_f82f5f9f9a,GOVERN / Supply Chain Risk Management / Supply Chain Security Practice Integration,CRI Profile v2.2,DTOP-OLD
+sub_be8084b167,IDENTIFY / Asset Management / Data & Metadata Inventory,CRI Profile v2.2,DTOP-OLD
+sub_3010f5388f,PROTECT / Awareness and Training / Specialized Role Awareness & Training,CRI Profile v2.2,DTOP-OLD
+sub_cf445d91cf,PROTECT / Platform Security / Hardware Maintenance,CRI Profile v2.2,DTOP-OLD
+sub_8acf0a93e8,EXTEND / Third-Party Contracts and Agreements / Contract General Requirements,CRI Profile v2.2,DTOP-OLD
+sub_3ed4264534,EXTEND / Third-Party Contracts and Agreements / Contract Cybersecurity-Related Requirements,CRI Profile v2.2,DTOP-OLD
+sub_5fc4df2b20,EXTEND / Procurement Planning and Due Diligence / Procurement Planning,CRI Profile v2.2,DTOP-OLD
+sub_daac57a3c5,EXTEND / Procurement Planning and Due Diligence / Prospective Third Party Due Diligence,CRI Profile v2.2,DTOP-OLD
+sub_1cfd0dc22e,EXTEND / Procurement Planning and Due Diligence / Technology & Cybersecurity Due Diligence,CRI Profile v2.2,DTOP-OLD
+sub_d2b32027fd,EXTEND / Monitoring and Managing Suppliers / Ongoing Third-Party Monitoring,CRI Profile v2.2,DTOP-OLD
+sub_923315ae90,EXTEND / Monitoring and Managing Suppliers / Ongoing Third-Party Management,CRI Profile v2.2,DTOP-OLD
+sub_2ebe38e189,EXTEND / Relationship Termination / Termination Planning,CRI Profile v2.2,DTOP-OLD
+sub_2a5e83149c,EXTEND / Relationship Termination / Termination Practices,CRI Profile v2.2,DTOP-OLD
+sub_3da5e68e25,"GOVERN / Roles, Responsibilities, and Authorities / Resource Adequacy",CRI Profile v2.2,DTOP-OLD
+sub_69ef32a804,IDENTIFY / Asset Management / Hardware Inventory,CRI Profile v2.2,DTOP-OLD
+sub_ebef4400be,"PROTECT / Identity Management, Authentication, and Access Control / Physical Access",CRI Profile v2.2,DTOP-OLD
+sub_0a4cc170c3,PROTECT / Awareness and Training / User Awareness & Training,CRI Profile v2.2,DTOP-OLD
+sub_57c8de0052,PROTECT / Technology Infrastructure Resilience / Environmental Threat Protections,CRI Profile v2.2,DTOP-OLD
+sub_fd0c7b4b54,DETECT / Continuous Monitoring / Physical Environment Monitoring,CRI Profile v2.2,DTOP-OLD
+sub_25d2815709,RESPOND / Incident Mitigation / Incident Containment,CRI Profile v2.2,DTOP-OLD
+sub_574f58bacf,GOVERN / Risk Management Strategy / Strategic Opportunities,CRI Profile v2.2,DTOP-OLD
+sub_1a58c62087,GOVERN / Independent Audit Function / Independent Audit Procedures,CRI Profile v2.2,DTOP-OLD
+sub_e287a81609,GOVERN / Independent Audit Function / Independent Audit Reporting,CRI Profile v2.2,DTOP-OLD
+sub_f23549bbcb,GOVERN / Independent Risk Management Function / Independent Risk Management Reporting,CRI Profile v2.2,DTOP-OLD
+sub_f478bb0246,GOVERN / Oversight / Risk Management Strategy Outcomes Review,CRI Profile v2.2,DTOP-OLD
+sub_c0c221f2da,"GOVERN / Policies, Processes, and Procedures / Policy & Procedure Review & Update",CRI Profile v2.2,DTOP-OLD
+sub_8136331f62,GOVERN / Risk Management Strategy / Risk Response Strategic Direction,CRI Profile v2.2,DTOP-OLD
+sub_f148f7590d,IDENTIFY / Inventory and Mapping / ID.IM-P1,NIST Privacy Framework,DTOP-OLD
+sub_541fbc4520,IDENTIFY / Inventory and Mapping / ID.IM-P2,NIST Privacy Framework,DTOP-OLD
+sub_5195896014,IDENTIFY / Inventory and Mapping / ID.IM-P3,NIST Privacy Framework,DTOP-OLD
+sub_111099bce1,IDENTIFY / Inventory and Mapping / ID.IM-P4,NIST Privacy Framework,DTOP-OLD
+sub_9a47dd6f14,IDENTIFY / Inventory and Mapping / ID.IM-P5,NIST Privacy Framework,DTOP-OLD
+sub_44be1ef09a,IDENTIFY / Inventory and Mapping / ID.IM-P6,NIST Privacy Framework,DTOP-OLD
+sub_981bf13533,IDENTIFY / Inventory and Mapping / ID.IM-P7,NIST Privacy Framework,DTOP-OLD
+sub_4da1137741,IDENTIFY / Inventory and Mapping / ID.IM-P8,NIST Privacy Framework,DTOP-OLD
+sub_3754c0d9aa,IDENTIFY / Business Environment / ID.BE-P1,NIST Privacy Framework,DTOP-OLD
+sub_8e875812b9,IDENTIFY / Business Environment / ID.BE-P2,NIST Privacy Framework,DTOP-OLD
+sub_7cfcc91ace,IDENTIFY / Business Environment / ID.BE-P3,NIST Privacy Framework,DTOP-OLD
+sub_39e703e3da,IDENTIFY / Business Environment / ID.BE-P4,NIST Privacy Framework,DTOP-OLD
+sub_c23e04cdc4,IDENTIFY / Business Environment / ID.BE-P5,NIST Privacy Framework,DTOP-OLD
+sub_24e1bbeee1,IDENTIFY / Business Environment / ID.BE-P6,NIST Privacy Framework,DTOP-OLD
+sub_10d6fda269,IDENTIFY / Risk Assessment / ID.RA-P1,NIST Privacy Framework,DTOP-OLD
+sub_15d81d5276,IDENTIFY / Risk Assessment / ID.RA-P3,NIST Privacy Framework,DTOP-OLD
+sub_ce1c2a32d3,IDENTIFY / Risk Assessment / ID.RA-P4,NIST Privacy Framework,DTOP-OLD
+sub_7e39321096,IDENTIFY / Risk Assessment / ID.RA-P5,NIST Privacy Framework,DTOP-OLD
+sub_ecbc22f743,IDENTIFY / Risk Assessment / ID.RA-P6,NIST Privacy Framework,DTOP-OLD
+sub_2b48c5d73a,"GOVERN / Governance Policies, Processes, and Procedures / GV.PO-P1",NIST Privacy Framework,DTOP-OLD
+sub_01766b920e,"GOVERN / Governance Policies, Processes, and Procedures / GV.PO-P2",NIST Privacy Framework,DTOP-OLD
+sub_fa090eea68,"GOVERN / Governance Policies, Processes, and Procedures / GV.PO-P5",NIST Privacy Framework,DTOP-OLD
+sub_063bcd51e4,"GOVERN / Governance Policies, Processes, and Procedures / GV.PO-P6",NIST Privacy Framework,DTOP-OLD
+sub_e5ee7f40fb,"GOVERN / Governance Policies, Processes, and Procedures / GV.PO-P7",NIST Privacy Framework,DTOP-OLD
+sub_7cb07bb532,GOVERN / Risk Management Strategy / GV.RM-P1,NIST Privacy Framework,DTOP-OLD
+sub_743ccb4a0b,GOVERN / Risk Management Strategy / GV.RM-P2,NIST Privacy Framework,DTOP-OLD
+sub_7aca231f63,GOVERN / Risk Management Strategy / GV.RM-P4,NIST Privacy Framework,DTOP-OLD
+sub_a0f8b95189,GOVERN / Risk Management Strategy / GV.RM-P5,NIST Privacy Framework,DTOP-OLD
+sub_cc63d7aa24,GOVERN / Risk Management Strategy / GV.RM-P6,NIST Privacy Framework,DTOP-OLD
+sub_35aee9f460,GOVERN / Risk Management Strategy / GV.RM-P7,NIST Privacy Framework,DTOP-OLD
+sub_e8eee9ad12,GOVERN / Oversight / GV.OV-P1,NIST Privacy Framework,DTOP-OLD
+sub_26d2c8101b,GOVERN / Oversight / GV.OV-P2,NIST Privacy Framework,DTOP-OLD
+sub_5fa4be3d96,GOVERN / Oversight / GV.OV-P3,NIST Privacy Framework,DTOP-OLD
+sub_cd9a4778a1,"GOVERN / Roles, Responsibilities, and Authorities / GV.RR-P1",NIST Privacy Framework,DTOP-OLD
+sub_40a7823c9a,"GOVERN / Roles, Responsibilities, and Authorities / GV.RR-P2",NIST Privacy Framework,DTOP-OLD
+sub_1015a95bf7,"GOVERN / Roles, Responsibilities, and Authorities / GV.RR-P3",NIST Privacy Framework,DTOP-OLD
+sub_261bed82b4,"GOVERN / Roles, Responsibilities, and Authorities / GV.RR-P4",NIST Privacy Framework,DTOP-OLD
+sub_f4c3f637b4,GOVERN / Data Processing Ecosystem Risk Management / GV.DE-P1,NIST Privacy Framework,DTOP-OLD
+sub_24360d7300,GOVERN / Data Processing Ecosystem Risk Management / GV.DE-P2,NIST Privacy Framework,DTOP-OLD
+sub_11285cf158,GOVERN / Data Processing Ecosystem Risk Management / GV.DE-P3,NIST Privacy Framework,DTOP-OLD
+sub_77618ab534,GOVERN / Data Processing Ecosystem Risk Management / GV.DE-P4,NIST Privacy Framework,DTOP-OLD
+sub_3f7f71a275,GOVERN / Data Processing Ecosystem Risk Management / GV.DE-P5,NIST Privacy Framework,DTOP-OLD
+sub_3d9bd3e43b,GOVERN / Awareness and Training / GV.AT-P1,NIST Privacy Framework,DTOP-OLD
+sub_7b337f3a4f,GOVERN / Awareness and Training / GV.AT-P2,NIST Privacy Framework,DTOP-OLD
+sub_54e6e711d7,GOVERN / Monitoring and Review / GV.MT-P1,NIST Privacy Framework,DTOP-OLD
+sub_b2d3acad0e,GOVERN / Monitoring and Review / GV.MT-P2,NIST Privacy Framework,DTOP-OLD
+sub_d1ead6a64d,GOVERN / Monitoring and Review / GV.MT-P3,NIST Privacy Framework,DTOP-OLD
+sub_260b132867,GOVERN / Monitoring and Review / GV.MT-P4,NIST Privacy Framework,DTOP-OLD
+sub_3f153514e7,GOVERN / Monitoring and Review / GV.MT-P5,NIST Privacy Framework,DTOP-OLD
+sub_8059a9ca91,GOVERN / Monitoring and Review / GV.MT-P6,NIST Privacy Framework,DTOP-OLD
+sub_d6677afbf0,GOVERN / Monitoring and Review / GV.MT-P7,NIST Privacy Framework,DTOP-OLD
+sub_88e4f59f8e,"CONTROL / Data Processing Policies, Processes, and Procedures / CT.PO-P1",NIST Privacy Framework,DTOP-OLD
+sub_349a6f7e98,"CONTROL / Data Processing Policies, Processes, and Procedures / CT.PO-P2",NIST Privacy Framework,DTOP-OLD
+sub_8a1cfd7705,"CONTROL / Data Processing Policies, Processes, and Procedures / CT.PO-P3",NIST Privacy Framework,DTOP-OLD
+sub_6133e00c51,"CONTROL / Data Processing Policies, Processes, and Procedures / CT.PO-P4",NIST Privacy Framework,DTOP-OLD
+sub_543febc3a4,CONTROL / Data Processing Management / CT.DM-P1,NIST Privacy Framework,DTOP-OLD
+sub_55b58016a4,CONTROL / Data Processing Management / CT.DM-P2,NIST Privacy Framework,DTOP-OLD
+sub_de6d9e6732,CONTROL / Data Processing Management / CT.DM-P3,NIST Privacy Framework,DTOP-OLD
+sub_43de7678e1,CONTROL / Data Processing Management / CT.DM-P4,NIST Privacy Framework,DTOP-OLD
+sub_76ab184466,CONTROL / Data Processing Management / CT.DM-P5,NIST Privacy Framework,DTOP-OLD
+sub_d0d06427bf,CONTROL / Data Processing Management / CT.DM-P6,NIST Privacy Framework,DTOP-OLD
+sub_07ade4737d,CONTROL / Data Processing Management / CT.DM-P7,NIST Privacy Framework,DTOP-OLD
+sub_a649c86e69,CONTROL / Data Processing Management / CT.DM-P8,NIST Privacy Framework,DTOP-OLD
+sub_60800f893e,CONTROL / Data Processing Management / CT.DM-P9,NIST Privacy Framework,DTOP-OLD
+sub_b23fc815a6,CONTROL / Data Processing Management / CT.DM-P10,NIST Privacy Framework,DTOP-OLD
+sub_45a67b4e08,CONTROL / Data Processing Management / CT.DM-P11,NIST Privacy Framework,DTOP-OLD
+sub_44e879c640,CONTROL / Disassociated Processing / CT.DP-P1,NIST Privacy Framework,DTOP-OLD
+sub_aa5953090e,CONTROL / Disassociated Processing / CT.DP-P2,NIST Privacy Framework,DTOP-OLD
+sub_d4192eb5c2,CONTROL / Disassociated Processing / CT.DP-P3,NIST Privacy Framework,DTOP-OLD
+sub_e93b53ce55,CONTROL / Disassociated Processing / CT.DP-P4,NIST Privacy Framework,DTOP-OLD
+sub_72d2172cd5,CONTROL / Disassociated Processing / CT.DP-P5,NIST Privacy Framework,DTOP-OLD
+sub_adbdde2fdf,"COMMUNICATE / Communication Policies, Processes, and Procedures / CM.PO-P1",NIST Privacy Framework,DTOP-OLD
+sub_edcd5a3e10,"COMMUNICATE / Communication Policies, Processes, and Procedures / CM.PO-P2",NIST Privacy Framework,DTOP-OLD
+sub_f9159129f0,COMMUNICATE / Data Processing Awareness / CM.AW-P1,NIST Privacy Framework,DTOP-OLD
+sub_3295f54596,COMMUNICATE / Data Processing Awareness / CM.AW-P2,NIST Privacy Framework,DTOP-OLD
+sub_9e7913ea3a,COMMUNICATE / Data Processing Awareness / CM.AW-P3,NIST Privacy Framework,DTOP-OLD
+sub_8013e5c7be,COMMUNICATE / Data Processing Awareness / CM.AW-P4,NIST Privacy Framework,DTOP-OLD
+sub_e7a392adee,COMMUNICATE / Data Processing Awareness / CM.AW-P5,NIST Privacy Framework,DTOP-OLD
+sub_0bc853d1a9,COMMUNICATE / Data Processing Awareness / CM.AW-P6,NIST Privacy Framework,DTOP-OLD
+sub_76bb42027b,COMMUNICATE / Data Processing Awareness / CM.AW-P7,NIST Privacy Framework,DTOP-OLD
+sub_b92aa4563f,COMMUNICATE / Data Processing Awareness / CM.AW-P8,NIST Privacy Framework,DTOP-OLD
+sub_9901905d16,"PROTECT / Data Protection Policies, Processes, and Procedures / PR.PO-P5",NIST Privacy Framework,DTOP-OLD
+sub_9f43181524,"PROTECT / Data Protection Policies, Processes, and Procedures / PR.PO-P7",NIST Privacy Framework,DTOP-OLD
+sub_76205eacc1,"PROTECT / Identity Management, Authentication, and Access Control / PR.AA-P1",NIST Privacy Framework,DTOP-OLD
+sub_a5070a8ae5,"PROTECT / Identity Management, Authentication, and Access Control / PR.AA-P2",NIST Privacy Framework,DTOP-OLD
+sub_ab9d45142b,"PROTECT / Identity Management, Authentication, and Access Control / PR.AA-P3",NIST Privacy Framework,DTOP-OLD
+sub_105fcf38ce,"PROTECT / Identity Management, Authentication, and Access Control / PR.AA-P4",NIST Privacy Framework,DTOP-OLD
+sub_a4c0d03211,"PROTECT / Identity Management, Authentication, and Access Control / PR.AA-P5",NIST Privacy Framework,DTOP-OLD
+sub_08e6f690a3,"PROTECT / Identity Management, Authentication, and Access Control / PR.AA-P6",NIST Privacy Framework,DTOP-OLD
+sub_04d1e234f3,PROTECT / Data Security / PR.DS-P1,NIST Privacy Framework,DTOP-OLD
+sub_fa8ae2a45b,PROTECT / Data Security / PR.DS-P2,NIST Privacy Framework,DTOP-OLD
+sub_a87250ac97,PROTECT / Data Security / PR.DS-P3,NIST Privacy Framework,DTOP-OLD
+sub_be50effdbc,PROTECT / Data Security / PR.DS-P8,NIST Privacy Framework,DTOP-OLD
+sub_4d8c82a840,PROTECT / Data Security / PR.DS-P9,NIST Privacy Framework,DTOP-OLD
+sub_f16b2402b5,PROTECT / Data Security / PR.DS-P10,NIST Privacy Framework,DTOP-OLD
+sub_b285a841a4,PROTECT / Platform Security / PR.PS-P1,NIST Privacy Framework,DTOP-OLD
+sub_b54a59e29e,PROTECT / Platform Security / PR.PS-P2,NIST Privacy Framework,DTOP-OLD
+sub_bcfc8c2af7,PROTECT / Platform Security / PR.PS-P3,NIST Privacy Framework,DTOP-OLD
+sub_7c4bb304a2,PROTECT / Platform Security / PR.PS-P4,NIST Privacy Framework,DTOP-OLD
+sub_944215f24c,PROTECT / Technology Infrastructure Resilience / PR.IR-P1,NIST Privacy Framework,DTOP-OLD
+sub_ca628975df,PROTECT / Technology Infrastructure Resilience / PR.IR-P2,NIST Privacy Framework,DTOP-OLD
+sub_8ebfe5c476,PROTECT / Technology Infrastructure Resilience / PR.IR-P3,NIST Privacy Framework,DTOP-OLD
+sub_e4ef2a588e,PROTECT / Technology Infrastructure Resilience / PR.IR-P4,NIST Privacy Framework,DTOP-OLD
+sub_23feaa2a3b,"PROTECT / Identity Management, Authentication and Access Control / Identity Lifecycle",CRA Profile,DTOP-OLD
+sub_342d633645,"PROTECT / Identity Management, Authentication and Access Control / Privileged Access",CRA Profile,DTOP-OLD
+sub_f1ea7fee65,"PROTECT / Identity Management, Authentication and Access Control / Authentication",CRA Profile,DTOP-OLD
+sub_6e1775c980,"PROTECT / Identity Management, Authentication and Access Control / Non-Human Identity",CRA Profile,DTOP-OLD
+sub_0e78706232,"PROTECT / Identity Management, Authentication and Access Control / Access Control",CRA Profile,DTOP-OLD
+sub_37d66023a2,"PROTECT / Identity Management, Authentication and Access Control / Access Review",CRA Profile,DTOP-OLD
+sub_0f6e135ad1,"PROTECT / Identity Management, Authentication and Access Control / Federation & SSO",CRA Profile,DTOP-OLD
+sub_02e3985ee2,"PROTECT / Identity Management, Authentication and Access Control / Credential Management",CRA Profile,DTOP-OLD
+sub_7fd6361f5c,"PROTECT / Identity Management, Authentication and Access Control / Account Hygiene",CRA Profile,DTOP-OLD
+sub_569ffe353a,PROTECT / Network Security / Network Architecture,CRA Profile,DTOP-OLD
+sub_b91a398f6f,PROTECT / Network Security / Perimeter Security,CRA Profile,DTOP-OLD
+sub_3ab76a6337,"PROTECT / Identity Management, Authentication and Access Control / Remote Access",CRA Profile,DTOP-OLD
+sub_fe3b070ffb,PROTECT / Network Security / DNS Security,CRA Profile,DTOP-OLD
+sub_558dc7b8e7,IDENTIFY / Asset Management,CRA Profile,DTOP-OLD
+sub_6870cd0885,PROTECT / Platform Security / Configuration Management,CRA Profile,DTOP-OLD
+sub_ea81441d8d,IDENTIFY / Improvement / Vulnerability Management,CRA Profile,DTOP-OLD
+sub_2b971dcbb2,DETECT / Continuous Monitoring / Network Monitoring,CRA Profile,DTOP-OLD
+sub_4e690ebff6,PROTECT / Network Security / Wireless Security,CRA Profile,DTOP-OLD
+sub_c5b7b14921,PROTECT / Network Security / DDoS Resilience,CRA Profile,DTOP-OLD
+sub_6266ac4acd,PROTECT / Platform Security / Secure SDLC,CRA Profile,DTOP-OLD
+sub_01c724116f,IDENTIFY / Improvement / Application Testing,CRA Profile,DTOP-OLD
+sub_374d18c5a5,IDENTIFY / Improvement / Open Source Risk,CRA Profile,DTOP-OLD
+sub_12bf733623,PROTECT / Platform Security / API Security,CRA Profile,DTOP-OLD
+sub_41cc9db8ce,IDENTIFY / Risk Assessment / Threat Modelling,CRA Profile,DTOP-OLD
+sub_e4e3d68d10,IDENTIFY / Improvement / Penetration Testing,CRA Profile,DTOP-OLD
+sub_369ed3e63c,PROTECT / Platform Security / Secrets Management,CRA Profile,DTOP-OLD
+sub_23767766cd,PROTECT / Platform Security / Secure Coding,CRA Profile,DTOP-OLD
+sub_1ae18509b2,IDENTIFY / Asset Management / SBOM,CRA Profile,DTOP-OLD
+sub_64c5493212,PROTECT / Platform Security / Container Security,CRA Profile,DTOP-OLD
+sub_74c29d266c,IDENTIFY / Risk Assessment / CSPM,CRA Profile,DTOP-OLD
+sub_f30cc54b79,GOVERN / Organizational Context / Cloud Governance,CRA Profile,DTOP-OLD
+sub_8c78571f79,PROTECT / Data Security / Cloud Encryption,CRA Profile,DTOP-OLD
+sub_cdf7a739c7,PROTECT / Platform Security / Kubernetes Security,CRA Profile,DTOP-OLD
+sub_24b4365ce4,DETECT / Continuous Monitoring / Cloud Logging,CRA Profile,DTOP-OLD
+sub_aa7e3caf05,DETECT / Continuous Monitoring / Cloud Workload Protection,CRA Profile,DTOP-OLD
+sub_c9ba759cac,PROTECT / Platform Security / IaC Security,CRA Profile,DTOP-OLD
+sub_0017639ce4,"GOVERN / Roles, Responsibilities, and Authorities / Shared Responsibility",CRA Profile,DTOP-OLD
+sub_2ffdeedab3,DETECT / Continuous Monitoring / Cloud Network Security,CRA Profile,DTOP-OLD
+sub_3c09a7419c,GOVERN / Organizational Context / Multi-Cloud Governance,CRA Profile,DTOP-OLD
+sub_8c69ab579b,DETECT / Continuous Monitoring / SOC Operations,CRA Profile,DTOP-OLD
+sub_3af2ac0571,DETECT / Adverse Event Analysis / SIEM,CRA Profile,DTOP-OLD
+sub_1ba9a03bd8,RESPOND / Incident Management / Incident Response,CRA Profile,DTOP-OLD
+sub_50ea537edf,DETECT / Adverse Event Analysis / Threat Intelligence,CRA Profile,DTOP-OLD
+sub_3faebd0e73,DETECT / Adverse Event Analysis / Threat Hunting,CRA Profile,DTOP-OLD
+sub_237e89cd71,RESPOND / Incident Analysis / Forensics,CRA Profile,DTOP-OLD
+sub_aee9069b3b,RECOVER / Incident Recovery Plan Execution / Business Continuity,CRA Profile,DTOP-OLD
+sub_137e6d040a,RESPOND / Incident Management / SOAR,CRA Profile,DTOP-OLD
+sub_ba0d49330f,RESPOND / Incident Management / Crisis Management,CRA Profile,DTOP-OLD
+sub_c12abc4b90,RECOVER / Incident Recovery Communication / Post-Incident Review,CRA Profile,DTOP-OLD
+sub_6067213101,IDENTIFY / Asset Management / Data Classification,CRA Profile,DTOP-OLD
+sub_d05302ffa9,IDENTIFY / Risk Assessment / DPIA,CRA Profile,DTOP-OLD
+sub_1e3ac4d45c,PROTECT / Data Security / Consent Management,CRA Profile,DTOP-OLD
+sub_7699e4cee4,RESPOND / Incident Management / Data Subject Rights,CRA Profile,DTOP-OLD
+sub_6c93b3ff05,PROTECT / Data Security / Data Retention,CRA Profile,DTOP-OLD
+sub_75cae775ea,PROTECT / Data Security / Privacy by Design,CRA Profile,DTOP-OLD
+sub_d6c6488af4,RESPOND / Incident Management / Breach Notification,CRA Profile,DTOP-OLD
+sub_4c499e4ea4,GOVERN / Policy / Cross-Border Transfers,CRA Profile,DTOP-OLD
+sub_2ed8f0bde5,"GOVERN / Roles, Responsibilities, and Authorities / Privacy Governance",CRA Profile,DTOP-OLD
+sub_63be834193,PROTECT / Data Security / Data Loss Prevention,CRA Profile,DTOP-OLD
+sub_f573f41e89,GOVERN / Risk Management Strategy / TPRM Programme,CRA Profile,DTOP-OLD
+sub_58d5637970,GOVERN / Risk Management Strategy / Supplier Contracts,CRA Profile,DTOP-OLD
+sub_ef379053fb,IDENTIFY / Risk Assessment / Supplier Monitoring,CRA Profile,DTOP-OLD
+sub_fd3a88fbe0,"PROTECT / Identity Management, Authentication and Access Control / Supplier Offboarding",CRA Profile,DTOP-OLD
+sub_89601c3578,PROTECT / Platform Security / Software Supply Chain,CRA Profile,DTOP-OLD
+sub_e530fb33ba,IDENTIFY / Risk Assessment / Concentration Risk,CRA Profile,DTOP-OLD
+sub_8e48b4563c,IDENTIFY / Risk Assessment / Fourth-Party Risk,CRA Profile,DTOP-OLD
+sub_7b9e5d5cfa,RESPOND / Incident Management / Third-Party Incidents,CRA Profile,DTOP-OLD
+sub_c0c0d9b262,GOVERN / Policy / Open Source Governance,CRA Profile,DTOP-OLD
+sub_9c6b0b7806,IDENTIFY / Asset Management / Supplier Register,CRA Profile,DTOP-OLD
+sub_5ca95cdd99,"PROTECT / Identity Management, Authentication and Access Control / Background Screening",CRA Profile,DTOP-OLD
+sub_d85873c5ba,PROTECT / Awareness and Training / Security Training,CRA Profile,DTOP-OLD
+sub_7c31fae515,"GOVERN / Roles, Responsibilities, and Authorities / Disciplinary Process",CRA Profile,DTOP-OLD
+sub_f874d18888,"PROTECT / Identity Management, Authentication and Access Control / Physical Access Control",CRA Profile,DTOP-OLD
+sub_6bd9c9ded9,DETECT / Continuous Monitoring / Physical Monitoring,CRA Profile,DTOP-OLD
+sub_f604776f89,PROTECT / Platform Security / Environmental Controls,CRA Profile,DTOP-OLD
+sub_3167426bfc,DETECT / Adverse Event Analysis / Insider Threat,CRA Profile,DTOP-OLD
+sub_9879ae6c1e,"PROTECT / Identity Management, Authentication and Access Control / Employee Offboarding",CRA Profile,DTOP-OLD
+sub_ddc53af5b4,PROTECT / Awareness and Training / Phishing Simulation,CRA Profile,DTOP-OLD
+sub_222ec22c6e,"PROTECT / Identity Management, Authentication and Access Control / Clearance Management",CRA Profile,DTOP-OLD
+sub_f4d3f19def,GOVERN / Organizational Context / AI Governance,CRA Profile,DTOP-OLD
+sub_12962a864d,IDENTIFY / Risk Assessment / AI Model Risk,CRA Profile,DTOP-OLD
+sub_fa353d24db,PROTECT / Data Security / Training Data Security,CRA Profile,DTOP-OLD
+sub_7b68260c7f,GOVERN / Risk Management Strategy / Human Oversight,CRA Profile,DTOP-OLD
+sub_7ace7eaab8,DETECT / Continuous Monitoring / Model Monitoring,CRA Profile,DTOP-OLD
+sub_725e77769f,IDENTIFY / Improvement / Adversarial Testing,CRA Profile,DTOP-OLD
+sub_432926f55c,IDENTIFY / Risk Assessment / AI Third-Party Risk,CRA Profile,DTOP-OLD
+sub_b93573c3a2,GOVERN / Policy / AI Explainability,CRA Profile,DTOP-OLD
+sub_8c592bab23,GOVERN / Policy / GenAI Policy,CRA Profile,DTOP-OLD
+sub_8d63114ad0,RESPOND / Incident Management / AI Incident Response,CRA Profile,DTOP-OLD
+sub_82d0d0861a,"PROTECT / Identity Management, Authentication and Access Control / Segregation of Duties",CRA Profile,DTOP-OLD
+sub_08b0945efd,"PROTECT / Identity Management, Authentication and Access Control / Emergency Access",CRA Profile,DTOP-OLD
+sub_45808dbb25,"PROTECT / Identity Management, Authentication and Access Control / Certificate Management",CRA Profile,DTOP-OLD
+sub_8cd92de527,"PROTECT / Identity Management, Authentication and Access Control / Zero Trust",CRA Profile,DTOP-OLD
+sub_243d0463a7,DETECT / Continuous Monitoring / IDS/IPS,CRA Profile,DTOP-OLD
+sub_f90041cc38,DETECT / Continuous Monitoring / Endpoint Security,CRA Profile,DTOP-OLD
+sub_b6c1f6b329,PROTECT / Platform Security / Time Synchronisation,CRA Profile,DTOP-OLD
+sub_2e8038c3d0,PROTECT / Platform Security / DevSecOps,CRA Profile,DTOP-OLD
+sub_f0d55a7a11,PROTECT / Platform Security / Secure Design Patterns,CRA Profile,DTOP-OLD
+sub_8c17da5445,"PROTECT / Identity Management, Authentication and Access Control / CIEM",CRA Profile,DTOP-OLD
+sub_b3a243c017,PROTECT / Platform Security / Serverless Security,CRA Profile,DTOP-OLD
+sub_a0fa37eddb,RECOVER / Incident Recovery Plan Execution / Backup & Recovery,CRA Profile,DTOP-OLD
+sub_34afde2561,IDENTIFY / Asset Management / Attack Surface Management,CRA Profile,DTOP-OLD
+sub_b548b7dfbc,GOVERN / Policy / Records of Processing,CRA Profile,DTOP-OLD
+sub_a2672f2f39,PROTECT / Data Security / Anonymisation,CRA Profile,DTOP-OLD
+sub_4c5aa16538,GOVERN / Risk Management Strategy / Right to Audit,CRA Profile,DTOP-OLD
+sub_27a76d306a,IDENTIFY / Risk Assessment / Supplier Certifications,CRA Profile,DTOP-OLD
+sub_989ca78ea9,PROTECT / Awareness and Training / Clean Desk Policy,CRA Profile,DTOP-OLD
+sub_dc1a62a694,"PROTECT / Identity Management, Authentication and Access Control / Visitor Management",CRA Profile,DTOP-OLD
+sub_2c833f94bb,PROTECT / Platform Security / Output Controls,CRA Profile,DTOP-OLD
+sub_a4badb1082,IDENTIFY / Asset Management / AI Inventory,CRA Profile,DTOP-OLD
+sub_4b4614e6a4,GOVERN / Organizational Context / ISMS,CRA Profile,DTOP-OLD
+sub_6329ed12a0,GOVERN / Risk Management Strategy / Cyber Risk Register,CRA Profile,DTOP-OLD
+sub_e8bb05ac69,GOVERN / Oversight / Security Metrics,CRA Profile,DTOP-OLD
+sub_baaa1af206,GOVERN / Policy / Exception Management,CRA Profile,DTOP-OLD
+sub_9b2af5de41,GOVERN / Organizational Context / Regulatory Compliance,CRA Profile,DTOP-OLD
+sub_716a72b891,PROTECT / Data Security / Cryptography Policy,CRA Profile,DTOP-OLD
+sub_de898116b6,PROTECT / Data Security / Key Lifecycle Management,CRA Profile,DTOP-OLD
+sub_580fae5e28,PROTECT / Data Security / HSM Usage,CRA Profile,DTOP-OLD
+sub_8aebaa43f0,IDENTIFY / Improvement / Vulnerability Programme,CRA Profile,DTOP-OLD
+sub_9618ca5024,IDENTIFY / Improvement / Infrastructure Pen Testing,CRA Profile,DTOP-OLD
+sub_3128be4ca5,IDENTIFY / Improvement / Responsible Disclosure,CRA Profile,DTOP-OLD
+sub_b379b3c2e6,"GOVERN / Roles, Responsibilities, and Authorities / Architecture Review",CRA Profile,DTOP-OLD
+sub_7c36368354,IDENTIFY / Asset Management / Data Flow Diagrams,CRA Profile,DTOP-OLD
+sub_b8cef2606b,PROTECT / Platform Security / Change Management,CRA Profile,DTOP-OLD
+sub_bb5667e1cf,DETECT / Continuous Monitoring / Log Management,CRA Profile,DTOP-OLD
+sub_2499501226,DETECT / Continuous Monitoring / Privileged Activity Logging,CRA Profile,DTOP-OLD
+sub_c95a08c72b,DETECT / Adverse Event Analysis / Alert Tuning,CRA Profile,DTOP-OLD
+sub_8e7da0ea9d,PROTECT / Platform Security / Software Signing,CRA Profile,DTOP-OLD
+sub_0395452127,PROTECT / Platform Security / Artefact Repository Security,CRA Profile,DTOP-OLD
+sub_77cecee398,PROTECT / Data Security / Data-at-Rest Encryption,CRA Profile,DTOP-OLD
+sub_7f77b60980,PROTECT / Data Security / Data-in-Transit Encryption,CRA Profile,DTOP-OLD
+sub_93564403b9,PROTECT / Data Security / Data Masking,CRA Profile,DTOP-OLD
+sub_c19c4048a8,RECOVER / Incident Recovery Plan Execution / RTO/RPO Definition,CRA Profile,DTOP-OLD
+sub_de8dc70aae,RESPOND / Incident Management / Crisis Communications,CRA Profile,DTOP-OLD
+sub_fbe011b172,RECOVER / Incident Recovery Plan Execution / Redundancy Testing,CRA Profile,DTOP-OLD
+sub_07e5a44c64,PROTECT / Awareness and Training / Security Culture,CRA Profile,DTOP-OLD
+sub_9cada03876,PROTECT / Awareness and Training / Role-Based Training,CRA Profile,DTOP-OLD
+sub_a2c4bb6a26,"PROTECT / Identity Management, Authentication and Access Control / Conditional Access",CRA Profile,DTOP-OLD
+sub_b2a0f9f9e4,PROTECT / Platform Security / Email Security,CRA Profile,DTOP-OLD
+sub_9699267a9d,PROTECT / Platform Security / WAF,CRA Profile,DTOP-OLD
+sub_da09c83212,IDENTIFY / Risk Assessment / Cloud Benchmark Compliance,CRA Profile,DTOP-OLD
+sub_03025da4a0,GOVERN / Organizational Context / Security Strategy,CRA Profile,DTOP-OLD
+sub_1d59148148,"PROTECT / Identity Management, Authentication and Access Control / Production Access Control",CRA Profile,DTOP-OLD
+sub_8aa5613b94,GOVERN / Policy / Privacy Notices,CRA Profile,DTOP-OLD
+sub_21a02e12d8,IDENTIFY / Improvement / Third-Party Pen Testing,CRA Profile,DTOP-OLD
+sub_bb15c67f41,RECOVER / Incident Recovery Plan Execution / Model Versioning,CRA Profile,DTOP-OLD
+sub_6afd768a5a,IDENTIFY / Improvement / Purple Team Exercises,CRA Profile,DTOP-OLD
+sub_efec40cceb,GOVERN / Organizational Context / Identity Lifecycle,CSA Profile,DTOP-OLD
+sub_ce0554b0f6,"IDENTIFY / Identity Management, Authentication, and Access Control / Identity Lifecycle",CSA Profile,DTOP-OLD
+sub_165f5aa7b3,"IDENTIFY / Identity Management, Authentication, and Access Control / Non-Human Identity",CSA Profile,DTOP-OLD
+sub_7700b21ad1,"PROTECT / Identity Management, Authentication, and Access Control / Access Management",CSA Profile,DTOP-OLD
+sub_06853952fa,"PROTECT / Identity Management, Authentication, and Access Control / Privileged Access",CSA Profile,DTOP-OLD
+sub_b3892756c5,"PROTECT / Identity Management, Authentication, and Access Control / Authentication",CSA Profile,DTOP-OLD
+sub_3b0d707fba,"PROTECT / Identity Management, Authentication, and Access Control / Federation & SSO",CSA Profile,DTOP-OLD
+sub_738f5a75ac,DETECT / Adverse Event Analysis / Authentication Monitoring,CSA Profile,DTOP-OLD
+sub_974f25a0d3,GOVERN / Oversight / Access Review,CSA Profile,DTOP-OLD
+sub_9260b0d6c0,"PROTECT / Identity Management, Authentication, and Access Control / Directory Security",CSA Profile,DTOP-OLD
+sub_9c58b848dd,"PROTECT / Identity Management, Authentication, and Access Control / Zero Trust Architecture",CSA Profile,DTOP-OLD
+sub_0b8c6df74d,PROTECT / Infrastructure Security / Network Segmentation,CSA Profile,DTOP-OLD
+sub_e1d3b47ad5,PROTECT / Infrastructure Security / Firewall Management,CSA Profile,DTOP-OLD
+sub_30ccd594d8,GOVERN / Policy / Firewall Management,CSA Profile,DTOP-OLD
+sub_44b554a5e2,PROTECT / Infrastructure Security / DNS Security,CSA Profile,DTOP-OLD
+sub_85241f13f2,"PROTECT / Identity Management, Authentication, and Access Control / Remote Access",CSA Profile,DTOP-OLD
+sub_11fa896129,PROTECT / Infrastructure Security / Remote Access,CSA Profile,DTOP-OLD
+sub_616814d586,PROTECT / Infrastructure Security / Endpoint Management,CSA Profile,DTOP-OLD
+sub_0db820a6c5,DETECT / Continuous Monitoring / Endpoint Detection,CSA Profile,DTOP-OLD
+sub_ceadbcdfad,PROTECT / Data Security / Media Controls,CSA Profile,DTOP-OLD
+sub_568b3925e2,IDENTIFY / Asset Management / Asset Inventory,CSA Profile,DTOP-OLD
+sub_f719833bfe,IDENTIFY / Asset Management / Asset Classification,CSA Profile,DTOP-OLD
+sub_05a54e8c26,IDENTIFY / Risk Assessment / Vulnerability Management,CSA Profile,DTOP-OLD
+sub_d51824f381,IDENTIFY / Risk Assessment / Vulnerability Scanning,CSA Profile,DTOP-OLD
+sub_272bd4d34b,PROTECT / Infrastructure Security / Patch Management,CSA Profile,DTOP-OLD
+sub_bc550ec964,RECOVER / Incident Recovery Plan Execution / Network Resilience,CSA Profile,DTOP-OLD
+sub_1922086fea,PROTECT / Data Security / Encryption in Transit,CSA Profile,DTOP-OLD
+sub_b79c00c5ec,PROTECT / Platform Security / Secure SDLC,CSA Profile,DTOP-OLD
+sub_bec1799a52,GOVERN / Policy / Security Requirements,CSA Profile,DTOP-OLD
+sub_1066070339,IDENTIFY / Risk Assessment / Threat Modelling,CSA Profile,DTOP-OLD
+sub_f3f3f3d17e,PROTECT / Platform Security / SAST,CSA Profile,DTOP-OLD
+sub_df7c6315e0,PROTECT / Platform Security / DAST,CSA Profile,DTOP-OLD
+sub_2fbc238e4b,IDENTIFY / Risk Assessment / SCA,CSA Profile,DTOP-OLD
+sub_57d049360e,IDENTIFY / Risk Assessment / Penetration Testing,CSA Profile,DTOP-OLD
+sub_9e601eaeda,PROTECT / Platform Security / API Security,CSA Profile,DTOP-OLD
+sub_762c01c088,IDENTIFY / Risk Assessment / API Security,CSA Profile,DTOP-OLD
+sub_5405a0e727,PROTECT / Platform Security / DevSecOps,CSA Profile,DTOP-OLD
+sub_f514c1b563,IDENTIFY / Asset Management / SBOM,CSA Profile,DTOP-OLD
+sub_b39cac875a,PROTECT / Platform Security / Container Security,CSA Profile,DTOP-OLD
+sub_6b03ea6399,PROTECT / Infrastructure Security / WAF,CSA Profile,DTOP-OLD
+sub_f604810c27,PROTECT / Platform Security / Application Hardening,CSA Profile,DTOP-OLD
+sub_c6ae99da91,GOVERN / Improvement / Remediation Tracking,CSA Profile,DTOP-OLD
+sub_5f2897d14e,GOVERN / Organizational Context / Cloud Governance,CSA Profile,DTOP-OLD
+sub_5c2495b80c,PROTECT / Infrastructure Security / Cloud Landing Zone,CSA Profile,DTOP-OLD
+sub_798d5795d4,GOVERN / Policy / Cloud Policy,CSA Profile,DTOP-OLD
+sub_973a2fae1c,DETECT / Continuous Monitoring / CSPM,CSA Profile,DTOP-OLD
+sub_829f430f15,PROTECT / Infrastructure Security / Configuration Management,CSA Profile,DTOP-OLD
+sub_660cf46485,IDENTIFY / Asset Management / Cloud Exposure,CSA Profile,DTOP-OLD
+sub_ffe67f5154,DETECT / Continuous Monitoring / CWPP,CSA Profile,DTOP-OLD
+sub_b8abc2ac55,PROTECT / Infrastructure Security / Container Orchestration,CSA Profile,DTOP-OLD
+sub_836cec0c7b,"PROTECT / Identity Management, Authentication, and Access Control / CIEM",CSA Profile,DTOP-OLD
+sub_1ad1621cc4,IDENTIFY / Asset Management / Non-Human Identity Cloud,CSA Profile,DTOP-OLD
+sub_9894c4c1b0,PROTECT / Data Security / Cloud Encryption,CSA Profile,DTOP-OLD
+sub_a07e37ee08,DETECT / Continuous Monitoring / Cloud Logging,CSA Profile,DTOP-OLD
+sub_d1c70eb4df,RECOVER / Incident Recovery Plan Execution / Cloud Resilience,CSA Profile,DTOP-OLD
+sub_58d694b343,PROTECT / Infrastructure Security / High Availability,CSA Profile,DTOP-OLD
+sub_9c2f4069f8,GOVERN / Supply Chain Risk Management / Cloud Provider Assurance,CSA Profile,DTOP-OLD
+sub_f4c59d9097,DETECT / Continuous Monitoring / SOC Operations,CSA Profile,DTOP-OLD
+sub_66973caa44,DETECT / Continuous Monitoring / SIEM,CSA Profile,DTOP-OLD
+sub_7a0839ede9,DETECT / Adverse Event Analysis / Detection Engineering,CSA Profile,DTOP-OLD
+sub_78c8d58733,DETECT / Continuous Monitoring / UEBA,CSA Profile,DTOP-OLD
+sub_7e496a44c6,IDENTIFY / Improvement / Threat Intelligence,CSA Profile,DTOP-OLD
+sub_671a80dcdb,IDENTIFY / Risk Assessment / Threat Intelligence,CSA Profile,DTOP-OLD
+sub_03ff247b6d,RESPOND / Incident Management / Incident Response,CSA Profile,DTOP-OLD
+sub_9ad1e22c96,RESPOND / Incident Management / Incident Classification,CSA Profile,DTOP-OLD
+sub_9e75732984,RESPOND / Incident Response Reporting and Communication / SOAR,CSA Profile,DTOP-OLD
+sub_193542638d,GOVERN / Improvement / Post-Incident Review,CSA Profile,DTOP-OLD
+sub_97d0fa3ac9,RESPOND / Incident Analysis / Forensics,CSA Profile,DTOP-OLD
+sub_999cac7a5f,RECOVER / Incident Recovery Plan Execution / BCP/DRP,CSA Profile,DTOP-OLD
+sub_08fda23256,RECOVER / Incident Recovery Plan Execution / Backup & Recovery,CSA Profile,DTOP-OLD
+sub_b8f82c2657,RECOVER / Incident Recovery Plan Execution / Failover,CSA Profile,DTOP-OLD
+sub_e4aa7e483e,IDENTIFY / Improvement / Red Teaming,CSA Profile,DTOP-OLD
+sub_bca05b760b,PROTECT / Data Security / Data Classification,CSA Profile,DTOP-OLD
+sub_182ba8b39e,"GOVERN / Roles, Responsibilities, and Authorities / Data Handling Training",CSA Profile,DTOP-OLD
+sub_61787bfc9d,"GOVERN / Roles, Responsibilities, and Authorities / Data Governance",CSA Profile,DTOP-OLD
+sub_5141e84bab,GOVERN / Policy / ROPA,CSA Profile,DTOP-OLD
+sub_649c616b11,GOVERN / Risk Management Strategy / DPIA,CSA Profile,DTOP-OLD
+sub_f1ed43c248,GOVERN / Policy / Privacy by Design,CSA Profile,DTOP-OLD
+sub_2e3af968ca,GOVERN / Policy / Consent Management,CSA Profile,DTOP-OLD
+sub_a8aa99c2a4,GOVERN / Oversight / DSAR,CSA Profile,DTOP-OLD
+sub_3ffbb13f83,GOVERN / Oversight / Data Subject Rights,CSA Profile,DTOP-OLD
+sub_8ca053f727,PROTECT / Data Security / DLP,CSA Profile,DTOP-OLD
+sub_445db41b85,GOVERN / Policy / DLP Policy,CSA Profile,DTOP-OLD
+sub_089c011878,PROTECT / Data Security / Data Retention,CSA Profile,DTOP-OLD
+sub_9f696bf4f9,RESPOND / Incident Response Reporting and Communication / Breach Notification,CSA Profile,DTOP-OLD
+sub_8fd4358001,GOVERN / Policy / Data Transfers,CSA Profile,DTOP-OLD
+sub_74cf3b3d68,GOVERN / Oversight / Privacy Audit,CSA Profile,DTOP-OLD
+sub_f8f25e499f,GOVERN / Supply Chain Risk Management / TPRM Programme,CSA Profile,DTOP-OLD
+sub_0f817b8d4e,GOVERN / Supply Chain Risk Management / Vendor Risk Classification,CSA Profile,DTOP-OLD
+sub_7ee0ad8a46,GOVERN / Supply Chain Risk Management / Vendor Due Diligence,CSA Profile,DTOP-OLD
+sub_d521e6dff4,GOVERN / Supply Chain Risk Management / Contractual Controls,CSA Profile,DTOP-OLD
+sub_71f1e992d2,GOVERN / Supply Chain Risk Management / Audit Rights,CSA Profile,DTOP-OLD
+sub_cfcf1e40bf,GOVERN / Supply Chain Risk Management / Continuous Monitoring,CSA Profile,DTOP-OLD
+sub_9e01d0837b,GOVERN / Supply Chain Risk Management / Vendor Monitoring,CSA Profile,DTOP-OLD
+sub_3893a74d95,GOVERN / Supply Chain Risk Management / Supply Chain Integrity,CSA Profile,DTOP-OLD
+sub_5519bb89eb,GOVERN / Supply Chain Risk Management / Fourth-Party Risk,CSA Profile,DTOP-OLD
+sub_b14c891e17,GOVERN / Supply Chain Risk Management / Vendor Offboarding,CSA Profile,DTOP-OLD
+sub_8b493df5cc,RESPOND / Incident Management / Third-Party Incident,CSA Profile,DTOP-OLD
+sub_6633d0d72f,GOVERN / Supply Chain Risk Management / Outsourcing Governance,CSA Profile,DTOP-OLD
+sub_87f439b92b,"PROTECT / Identity Management, Authentication, and Access Control / Third-Party Access",CSA Profile,DTOP-OLD
+sub_c83021e359,GOVERN / Risk Management Strategy / Concentration Risk,CSA Profile,DTOP-OLD
+sub_6f3f679492,GOVERN / Supply Chain Risk Management / Cloud Provider Risk,CSA Profile,DTOP-OLD
+sub_4b45693cf6,"GOVERN / Roles, Responsibilities, and Authorities / Background Screening",CSA Profile,DTOP-OLD
+sub_c2074b97c4,GOVERN / Policy / Employment Agreements,CSA Profile,DTOP-OLD
+sub_f60fe7c180,"GOVERN / Roles, Responsibilities, and Authorities / Security Awareness Training",CSA Profile,DTOP-OLD
+sub_3324fb511b,"GOVERN / Roles, Responsibilities, and Authorities / Phishing Simulation",CSA Profile,DTOP-OLD
+sub_23d0e1c678,"GOVERN / Roles, Responsibilities, and Authorities / Role-Based Training",CSA Profile,DTOP-OLD
+sub_afadbeef1b,DETECT / Continuous Monitoring / Insider Risk,CSA Profile,DTOP-OLD
+sub_9d246fa091,DETECT / Continuous Monitoring / User Activity Monitoring,CSA Profile,DTOP-OLD
+sub_3a7fe1b772,"PROTECT / Identity Management, Authentication, and Access Control / Offboarding",CSA Profile,DTOP-OLD
+sub_8102fe4837,"PROTECT / Identity Management, Authentication, and Access Control / Emergency Offboarding",CSA Profile,DTOP-OLD
+sub_6da17c0066,PROTECT / Infrastructure Security / Physical Access Control,CSA Profile,DTOP-OLD
+sub_9c0724e483,DETECT / Continuous Monitoring / Physical Monitoring,CSA Profile,DTOP-OLD
+sub_3e65cd54c7,PROTECT / Data Security / Clean Desk Policy,CSA Profile,DTOP-OLD
+sub_79f31dbce0,PROTECT / Infrastructure Security / Environmental Controls,CSA Profile,DTOP-OLD
+sub_9d794bbed4,PROTECT / Infrastructure Security / Visitor Management,CSA Profile,DTOP-OLD
+sub_a6026766a7,"GOVERN / Roles, Responsibilities, and Authorities / Security Culture",CSA Profile,DTOP-OLD
+sub_48e5e31791,GOVERN / Organizational Context / AI Governance,CSA Profile,DTOP-OLD
+sub_4ea0986b7d,IDENTIFY / Asset Management / AI Inventory,CSA Profile,DTOP-OLD
+sub_ab0f149435,GOVERN / Risk Management Strategy / AI Risk Assessment,CSA Profile,DTOP-OLD
+sub_41b36fffb0,PROTECT / Platform Security / AI Model Security,CSA Profile,DTOP-OLD
+sub_5f5dff223b,PROTECT / Data Security / Training Data Integrity,CSA Profile,DTOP-OLD
+sub_4b1f4d1879,DETECT / Continuous Monitoring / Model Monitoring,CSA Profile,DTOP-OLD
+sub_60d9ea66c6,GOVERN / Policy / AI Explainability,CSA Profile,DTOP-OLD
+sub_67131622a5,GOVERN / Policy / AI Transparency,CSA Profile,DTOP-OLD
+sub_7cbc41ff51,GOVERN / Supply Chain Risk Management / AI Third-Party Risk,CSA Profile,DTOP-OLD
+sub_b6d8d51bd5,GOVERN / Supply Chain Risk Management / AI Vendor Contracts,CSA Profile,DTOP-OLD
+sub_ff7b4bfb15,GOVERN / Policy / Agentic AI Governance,CSA Profile,DTOP-OLD
+sub_3407ba8400,"PROTECT / Identity Management, Authentication, and Access Control / Agentic AI Access",CSA Profile,DTOP-OLD
+sub_7d1108bfc8,GOVERN / Policy / AI Regulatory Compliance,CSA Profile,DTOP-OLD
+sub_df6b43f6f2,IDENTIFY / Improvement / AI Red Teaming,CSA Profile,DTOP-OLD
+sub_29989c5eb1,RESPOND / Incident Management / AI Incident Response,CSA Profile,DTOP-OLD
+sub_7a6b984dbd,GOVERN / GV.PO-01,CSA Master Framework Taxonomy,DTOP-OLD
+sub_2a2b664bea,GOVERN / GV.OV-02,CSA Master Framework Taxonomy,DTOP-OLD
+sub_4979e6e759,GOVERN / GV.RM-03,CSA Master Framework Taxonomy,DTOP-OLD
+sub_a599ca2a97,RESPOND / RS.CO-03,CSA Master Framework Taxonomy,DTOP-OLD
+sub_66831cc09c,PROTECT / PR.AA-01,CSA Master Framework Taxonomy,DTOP-OLD
+sub_994ce0fd94,PROTECT / PR.AA-04,CSA Master Framework Taxonomy,DTOP-OLD
+sub_789464ba3b,PROTECT / PR.AA-05,CSA Master Framework Taxonomy,DTOP-OLD
+sub_a280f47469,IDENTIFY / ID.RA-01,CSA Master Framework Taxonomy,DTOP-OLD
+sub_d9ec3e7965,PROTECT / PR.PS-01,CSA Master Framework Taxonomy,DTOP-OLD
+sub_35d2372797,PROTECT / PR.PS-02,CSA Master Framework Taxonomy,DTOP-OLD
+sub_54e5758294,RESPOND / RS.MA-01,CSA Master Framework Taxonomy,DTOP-OLD
+sub_f05328597d,RESPOND / RS.AN-03,CSA Master Framework Taxonomy,DTOP-OLD
+sub_2b2a1e760f,IDENTIFY / ID.RA-04,CSA Master Framework Taxonomy,DTOP-OLD
+sub_ddf509be85,RESPOND / RS.CO-02,CSA Master Framework Taxonomy,DTOP-OLD
+sub_79d4443680,GOVERN / GV.PO-02,CSA Master Framework Taxonomy,DTOP-OLD
+sub_043fc528ae,GOVERN / GV.SC-02,CSA Master Framework Taxonomy,DTOP-OLD
+sub_b9da549413,RESPOND / RS.CO-05,CSA Master Framework Taxonomy,DTOP-OLD
+sub_cee00de447,PROTECT / PR.AT-01,CSA Master Framework Taxonomy,DTOP-OLD
+sub_cbea92b7b7,PROTECT / PR.PS-06,CSA Master Framework Taxonomy,DTOP-OLD
+sub_309c9b847d,GOVERN / GV.RM-02,CSA Master Framework Taxonomy,DTOP-OLD
+sub_d9da5b669c,"PROTECT / Identity Management, Authentication and Access Control / Identity Lifecycle Management",CIS Profile,DTOP-OLD
+sub_c0695ab778,"PROTECT / Identity Management, Authentication and Access Control / Privileged Access Management",CIS Profile,DTOP-OLD
+sub_4e8a733ef1,"PROTECT / Identity Management, Authentication and Access Control / Authentication Standards",CIS Profile,DTOP-OLD
+sub_a7f08bdb12,"PROTECT / Identity Management, Authentication and Access Control / Access Review",CIS Profile,DTOP-OLD
+sub_3acce175a5,"PROTECT / Identity Management, Authentication and Access Control / Joiner-Mover-Leaver",CIS Profile,DTOP-OLD
+sub_30088b72aa,"PROTECT / Identity Management, Authentication and Access Control / Non-Human Identity Management",CIS Profile,DTOP-OLD
+sub_ce91514464,"PROTECT / Identity Management, Authentication and Access Control / Federation and SSO",CIS Profile,DTOP-OLD
+sub_1295b81e96,DETECT / Continuous Monitoring / Privileged Session Management,CIS Profile,DTOP-OLD
+sub_2b64b79886,"PROTECT / Identity Management, Authentication and Access Control / Authorization and RBAC",CIS Profile,DTOP-OLD
+sub_9bf79d2b99,IDENTIFY / Asset Management / Directory and Identity Store,CIS Profile,DTOP-OLD
+sub_028ec34481,"PROTECT / Identity Management, Authentication and Access Control / Credential Standards",CIS Profile,DTOP-OLD
+sub_b9686eab3e,"PROTECT / Identity Management, Authentication and Access Control / Zero Trust Identity",CIS Profile,DTOP-OLD
+sub_263c632eac,PROTECT / Technology Infrastructure Resilience / Network Segmentation,CIS Profile,DTOP-OLD
+sub_6679102592,PROTECT / Platform Security / Vulnerability and Patch Management,CIS Profile,DTOP-OLD
+sub_9126c1b35a,IDENTIFY / Asset Management / Asset Inventory,CIS Profile,DTOP-OLD
+sub_78d07d6e81,PROTECT / Platform Security / DNS Security,CIS Profile,DTOP-OLD
+sub_e38ef46d5f,"PROTECT / Identity Management, Authentication and Access Control / Secure Remote Access",CIS Profile,DTOP-OLD
+sub_ef9476655e,PROTECT / Platform Security / Endpoint Security,CIS Profile,DTOP-OLD
+sub_712ff3a03e,DETECT / Continuous Monitoring / Network Monitoring,CIS Profile,DTOP-OLD
+sub_e4d4e2363c,PROTECT / Platform Security / Wireless Security,CIS Profile,DTOP-OLD
+sub_576ddaef1b,PROTECT / Data Security / Encryption in Transit,CIS Profile,DTOP-OLD
+sub_2eecaf310e,PROTECT / Platform Security / Firewall Governance,CIS Profile,DTOP-OLD
+sub_ec5a2938c2,PROTECT / Platform Security / System Hardening,CIS Profile,DTOP-OLD
+sub_f43d8bb8eb,PROTECT / Technology Infrastructure Resilience / Network Resilience,CIS Profile,DTOP-OLD
+sub_82ddb37d3a,PROTECT / Platform Security / Secure Software Development,CIS Profile,DTOP-OLD
+sub_453c9993d9,PROTECT / Platform Security / Secure Code Testing,CIS Profile,DTOP-OLD
+sub_1b847dbcd8,PROTECT / Platform Security / Application Testing,CIS Profile,DTOP-OLD
+sub_c285ae3b38,PROTECT / Platform Security / Software Composition Analysis,CIS Profile,DTOP-OLD
+sub_d17fab4968,PROTECT / Platform Security / API Security,CIS Profile,DTOP-OLD
+sub_03cf514676,PROTECT / Platform Security / DevSecOps Automation,CIS Profile,DTOP-OLD
+sub_e8d2a4146f,RESPOND / Incident Response Communication / Vulnerability Disclosure,CIS Profile,DTOP-OLD
+sub_6649f6fd7a,PROTECT / Data Security / Secrets Management,CIS Profile,DTOP-OLD
+sub_0f8e9a3e58,PROTECT / Awareness and Training / Developer Security Training,CIS Profile,DTOP-OLD
+sub_7c75d96216,DETECT / Continuous Monitoring / Application Logging,CIS Profile,DTOP-OLD
+sub_9daa2e26c6,PROTECT / Platform Security / Container Security,CIS Profile,DTOP-OLD
+sub_b8374c46a3,PROTECT / Platform Security / Dependency Management,CIS Profile,DTOP-OLD
+sub_401872fa83,PROTECT / Platform Security / Cloud Governance,CIS Profile,DTOP-OLD
+sub_216874f7fc,DETECT / Continuous Monitoring / Cloud Security Posture Management,CIS Profile,DTOP-OLD
+sub_1310feeacf,PROTECT / Data Security / Cloud Encryption,CIS Profile,DTOP-OLD
+sub_7caf47a707,PROTECT / Platform Security / Kubernetes Security,CIS Profile,DTOP-OLD
+sub_58340b1354,"PROTECT / Identity Management, Authentication and Access Control / Cloud IAM and Entitlements",CIS Profile,DTOP-OLD
+sub_29be3c403d,DETECT / Continuous Monitoring / Cloud Audit Logging,CIS Profile,DTOP-OLD
+sub_4b24aab24f,PROTECT / Platform Security / Serverless and IaC Security,CIS Profile,DTOP-OLD
+sub_a4a3cca69d,DETECT / Continuous Monitoring / Cloud Anomaly Detection,CIS Profile,DTOP-OLD
+sub_1c1363ded1,GOVERN / Organizational Context / Multi-Cloud Security,CIS Profile,DTOP-OLD
+sub_a5ad33424e,PROTECT / Technology Infrastructure Resilience / Cloud Network Security,CIS Profile,DTOP-OLD
+sub_b764cdcd49,DETECT / Continuous Monitoring / Security Operations,CIS Profile,DTOP-OLD
+sub_fc363a90f7,RESPOND / Incident Management,CIS Profile,DTOP-OLD
+sub_9f325f3e34,DETECT / Adverse Event Analysis / Threat Intelligence,CIS Profile,DTOP-OLD
+sub_fc04330137,RECOVER / Incident Recovery Plan Execution / Backup and Recovery,CIS Profile,DTOP-OLD
+sub_7fe441989f,RESPOND / Incident Management / Security Automation,CIS Profile,DTOP-OLD
+sub_35eee79726,IDENTIFY / Risk Assessment / Vulnerability Management,CIS Profile,DTOP-OLD
+sub_2a34d33167,DETECT / Adverse Event Analysis / Threat Hunting,CIS Profile,DTOP-OLD
+sub_ce15a5b440,RECOVER / Incident Recovery Plan Execution / Business Continuity,CIS Profile,DTOP-OLD
+sub_9b816ee1fa,RECOVER / Incident Recovery Communication / Post-Incident Learning,CIS Profile,DTOP-OLD
+sub_7735cb797e,RESPOND / Incident Management / Alert Management,CIS Profile,DTOP-OLD
+sub_42cb500354,RESPOND / Incident Analysis / Digital Forensics,CIS Profile,DTOP-OLD
+sub_2aaed3db87,RESPOND / Incident Management / IR Testing,CIS Profile,DTOP-OLD
+sub_7389345923,IDENTIFY / Asset Management / Data Classification,CIS Profile,DTOP-OLD
+sub_a8ef899d58,PROTECT / Data Security / Data Loss Prevention,CIS Profile,DTOP-OLD
+sub_01d1f6f5ef,PROTECT / Data Security / Privacy Compliance,CIS Profile,DTOP-OLD
+sub_51dbd9600d,PROTECT / Data Security / Data Retention and Disposal,CIS Profile,DTOP-OLD
+sub_430fb1f488,GOVERN / Organizational Context / Privacy Impact Assessment,CIS Profile,DTOP-OLD
+sub_47167b5731,PROTECT / Data Security / Encryption at Rest,CIS Profile,DTOP-OLD
+sub_2d4c0c0854,RESPOND / Incident Response Communication / Breach Notification,CIS Profile,DTOP-OLD
+sub_a6818bbe01,GOVERN / Organizational Context / Data Governance,CIS Profile,DTOP-OLD
+sub_1d0c7e62f5,PROTECT / Data Security / Privacy by Design,CIS Profile,DTOP-OLD
+sub_31c980bbdb,IDENTIFY / Asset Management / Data Mapping,CIS Profile,DTOP-OLD
+sub_89d39cf218,IDENTIFY / Risk Assessment / Vendor Due Diligence,CIS Profile,DTOP-OLD
+sub_4cb0d1f2ad,GOVERN / Cybersecurity Supply Chain Risk Management / Supplier Contracts,CIS Profile,DTOP-OLD
+sub_ce07ac6345,IDENTIFY / Risk Assessment / Continuous Vendor Monitoring,CIS Profile,DTOP-OLD
+sub_386fe44f07,"PROTECT / Identity Management, Authentication and Access Control / Supplier Offboarding",CIS Profile,DTOP-OLD
+sub_65f0061530,GOVERN / Cybersecurity Supply Chain Risk Management / Software Supply Chain,CIS Profile,DTOP-OLD
+sub_c7cfde7374,IDENTIFY / Risk Assessment / Vendor Risk Tiering,CIS Profile,DTOP-OLD
+sub_cff1bec689,GOVERN / Cybersecurity Supply Chain Risk Management / Concentration Risk,CIS Profile,DTOP-OLD
+sub_0ec885766d,RESPOND / Incident Response Communication / Third-Party Incident Notification,CIS Profile,DTOP-OLD
+sub_133231cd33,PROTECT / Awareness and Training / Personnel Screening,CIS Profile,DTOP-OLD
+sub_89853d5b3a,PROTECT / Awareness and Training / Security Awareness,CIS Profile,DTOP-OLD
+sub_b24a3bbead,"PROTECT / Identity Management, Authentication and Access Control / Physical Access Control",CIS Profile,DTOP-OLD
+sub_7ade509da0,DETECT / Continuous Monitoring / Insider Risk Management,CIS Profile,DTOP-OLD
+sub_d5e2d9c4e6,"PROTECT / Identity Management, Authentication and Access Control / Personnel Offboarding",CIS Profile,DTOP-OLD
+sub_a740493002,GOVERN / Policy / Disciplinary Process,CIS Profile,DTOP-OLD
+sub_d7725baeb6,DETECT / Continuous Monitoring / Physical Surveillance,CIS Profile,DTOP-OLD
+sub_26d5bdb24d,PROTECT / Technology Infrastructure Resilience / Environmental Security,CIS Profile,DTOP-OLD
+sub_e540b8d83c,"PROTECT / Identity Management, Authentication and Access Control / Visitor Management",CIS Profile,DTOP-OLD
+sub_d37d3a0b23,PROTECT / Data Security / Physical Information Security,CIS Profile,DTOP-OLD
+sub_877aea0c5b,GOVERN / Organizational Context / AI Governance,CIS Profile,DTOP-OLD
+sub_79110d75ae,GOVERN / Organizational Context / AI Safety and Oversight,CIS Profile,DTOP-OLD
+sub_098a5d68c7,GOVERN / Organizational Context / AI Fairness and Ethics,CIS Profile,DTOP-OLD
+sub_68beaa930e,PROTECT / Platform Security / LLM and GenAI Security,CIS Profile,DTOP-OLD
+sub_d148e15502,PROTECT / Data Security / AI Training Data Governance,CIS Profile,DTOP-OLD
+sub_6b29fef80a,DETECT / Continuous Monitoring / AI Model Monitoring,CIS Profile,DTOP-OLD
+sub_e851453785,GOVERN / Cybersecurity Supply Chain Risk Management / Third-Party AI Model Risk,CIS Profile,DTOP-OLD
+sub_f077f5feba,GOVERN / Organizational Context / AI Transparency,CIS Profile,DTOP-OLD
+sub_7d838c9fd3,GOVERN / Organizational Context / Agentic AI Governance,CIS Profile,DTOP-OLD
+sub_724a0ec280,RESPOND / Incident Management / AI Incident Response,CIS Profile,DTOP-OLD
+sub_1b9112e22c,GOVERN / Risk Management Strategy / Enterprise Risk Management,CIS Profile,DTOP-OLD
+sub_2081568568,GOVERN / Policy / Security Policy,CIS Profile,DTOP-OLD
+sub_0328f8ae2e,GOVERN / Organizational Context / Regulatory Compliance,CIS Profile,DTOP-OLD
+sub_df047a61e9,IDENTIFY / Improvement / Audit and Assurance,CIS Profile,DTOP-OLD
+sub_982fa26e63,PROTECT / Data Security / Cryptography,CIS Profile,DTOP-OLD
+sub_7ef8c634f3,PROTECT / Platform Security / Change Management,CIS Profile,DTOP-OLD
+sub_3830cf293e,IDENTIFY / Risk Assessment / Penetration Testing,CIS Profile,DTOP-OLD
+sub_8362102ba1,IDENTIFY / Asset Management / Data Discovery,CIS Profile,DTOP-OLD
+sub_42560b5434,"PROTECT / Identity Management, Authentication and Access Control / Privileged Access Workstations",CIS Profile,DTOP-OLD
+sub_5419659e6c,"PROTECT / Identity Management, Authentication and Access Control / Emergency Access",CIS Profile,DTOP-OLD
+sub_e2a5f7668f,PROTECT / Platform Security / Secure Configuration,CIS Profile,DTOP-OLD
+sub_0e67856ca1,GOVERN / Cybersecurity Supply Chain Risk Management / Supply Chain Resilience,CIS Profile,DTOP-OLD
+sub_62ea06ad1c,GOVERN / Organizational Context / AI Regulatory Compliance,CIS Profile,DTOP-OLD
+sub_9897ac4c1d,PROTECT / Data Security / Cryptographic Agility,CIS Profile,DTOP-OLD
+sub_9730f514a0,NIST SP 800-53 Rev 5 / AC: Access Control / AC-01-00,MITRE SAFE-AI,DTOP-OLD
+sub_c74090eb4c,NIST SP 800-53 Rev 5 / AC: Access Control / AC-02-12,MITRE SAFE-AI,DTOP-OLD
+sub_a7e099cfab,NIST SP 800-53 Rev 5 / AC: Access Control / AC-03-00,MITRE SAFE-AI,DTOP-OLD
+sub_14427da41e,NIST SP 800-53 Rev 5 / AC: Access Control / AC-04-00,MITRE SAFE-AI,DTOP-OLD
+sub_936ee6ab59,NIST SP 800-53 Rev 5 / AC: Access Control / AC-04-09,MITRE SAFE-AI,DTOP-OLD
+sub_80966d1eba,NIST SP 800-53 Rev 5 / AC: Access Control / AC-04-15,MITRE SAFE-AI,DTOP-OLD
+sub_d8bd28a280,NIST SP 800-53 Rev 5 / AC: Access Control / AC-04-25,MITRE SAFE-AI,DTOP-OLD
+sub_38142beff9,NIST SP 800-53 Rev 5 / AC: Access Control / AC-05-00,MITRE SAFE-AI,DTOP-OLD
+sub_6d18971a33,NIST SP 800-53 Rev 5 / AC: Access Control / AC-06-00,MITRE SAFE-AI,DTOP-OLD
+sub_88e6c4d772,NIST SP 800-53 Rev 5 / AC: Access Control / AC-07-00,MITRE SAFE-AI,DTOP-OLD
+sub_c2d39e911d,NIST SP 800-53 Rev 5 / AC: Access Control / AC-12-00,MITRE SAFE-AI,DTOP-OLD
+sub_49605fbef5,NIST SP 800-53 Rev 5 / AC: Access Control / AC-14-00,MITRE SAFE-AI,DTOP-OLD
+sub_f1028b5b74,NIST SP 800-53 Rev 5 / AC: Access Control / AC-17-00,MITRE SAFE-AI,DTOP-OLD
+sub_b8534f1a56,NIST SP 800-53 Rev 5 / AC: Access Control / AC-20-00,MITRE SAFE-AI,DTOP-OLD
+sub_db3257ce23,NIST SP 800-53 Rev 5 / AC: Access Control / AC-21-00,MITRE SAFE-AI,DTOP-OLD
+sub_be4a9bb29c,NIST SP 800-53 Rev 5 / AC: Access Control / AC-23-00,MITRE SAFE-AI,DTOP-OLD
+sub_0ec83b38fb,NIST SP 800-53 Rev 5 / AC: Access Control / AC-24-00,MITRE SAFE-AI,DTOP-OLD
+sub_5cf3b547f4,NIST SP 800-53 Rev 5 / AT: Awareness and Training / AT-03-00,MITRE SAFE-AI,DTOP-OLD
+sub_75238a3763,NIST SP 800-53 Rev 5 / AU: Audit and Accountability / AU-02-00,MITRE SAFE-AI,DTOP-OLD
+sub_b8b41d7b63,NIST SP 800-53 Rev 5 / AU: Audit and Accountability / AU-03-00,MITRE SAFE-AI,DTOP-OLD
+sub_fd4151936c,NIST SP 800-53 Rev 5 / AU: Audit and Accountability / AU-06-00,MITRE SAFE-AI,DTOP-OLD
+sub_b80de82d3b,NIST SP 800-53 Rev 5 / AU: Audit and Accountability / AU-06-05,MITRE SAFE-AI,DTOP-OLD
+sub_1fe2d2702b,NIST SP 800-53 Rev 5 / AU: Audit and Accountability / AU-09-00,MITRE SAFE-AI,DTOP-OLD
+sub_87be0db72a,"NIST SP 800-53 Rev 5 / CA: Assessment, Authorization, and Monitoring / CA-02-00",MITRE SAFE-AI,DTOP-OLD
+sub_46532620c8,"NIST SP 800-53 Rev 5 / CA: Assessment, Authorization, and Monitoring / CA-08-00",MITRE SAFE-AI,DTOP-OLD
+sub_9cee2097a1,"NIST SP 800-53 Rev 5 / CA: Assessment, Authorization, and Monitoring / CA-09-00",MITRE SAFE-AI,DTOP-OLD
+sub_c31779ba83,NIST SP 800-53 Rev 5 / CM: Configuration Management / CM-02-00,MITRE SAFE-AI,DTOP-OLD
+sub_bde9c80abe,NIST SP 800-53 Rev 5 / CM: Configuration Management / CM-03-00,MITRE SAFE-AI,DTOP-OLD
+sub_24124a2c00,NIST SP 800-53 Rev 5 / CM: Configuration Management / CM-05-00,MITRE SAFE-AI,DTOP-OLD
+sub_c77279befa,NIST SP 800-53 Rev 5 / CM: Configuration Management / CM-07-00,MITRE SAFE-AI,DTOP-OLD
+sub_f2ecd4201a,NIST SP 800-53 Rev 5 / CM: Configuration Management / CM-11-00,MITRE SAFE-AI,DTOP-OLD
+sub_049e6707ee,NIST SP 800-53 Rev 5 / CM: Configuration Management / CM-13-00,MITRE SAFE-AI,DTOP-OLD
+sub_16920d9747,NIST SP 800-53 Rev 5 / CM: Configuration Management / CM-14-00,MITRE SAFE-AI,DTOP-OLD
+sub_8e4bc98ac8,NIST SP 800-53 Rev 5 / CP: Contingency Planning / CP-01-00,MITRE SAFE-AI,DTOP-OLD
+sub_83e05b4ee9,NIST SP 800-53 Rev 5 / CP: Contingency Planning / CP-09-00,MITRE SAFE-AI,DTOP-OLD
+sub_eff73a394b,NIST SP 800-53 Rev 5 / IA: Identification and Authentication / IA-02-00,MITRE SAFE-AI,DTOP-OLD
+sub_ddcbe76ac7,NIST SP 800-53 Rev 5 / IA: Identification and Authentication / IA-02-01,MITRE SAFE-AI,DTOP-OLD
+sub_8c3590ca9a,NIST SP 800-53 Rev 5 / IA: Identification and Authentication / IA-02-02,MITRE SAFE-AI,DTOP-OLD
+sub_fa6207cbea,NIST SP 800-53 Rev 5 / IA: Identification and Authentication / IA-03-00,MITRE SAFE-AI,DTOP-OLD
+sub_7864141060,NIST SP 800-53 Rev 5 / IA: Identification and Authentication / IA-06-00,MITRE SAFE-AI,DTOP-OLD
+sub_3951cb1940,NIST SP 800-53 Rev 5 / IA: Identification and Authentication / IA-08-00,MITRE SAFE-AI,DTOP-OLD
+sub_4d49eb5e3b,NIST SP 800-53 Rev 5 / IA: Identification and Authentication / IA-12-00,MITRE SAFE-AI,DTOP-OLD
+sub_c06a8555d4,NIST SP 800-53 Rev 5 / MA: Maintenance / MA-03-00,MITRE SAFE-AI,DTOP-OLD
+sub_3733c98e86,NIST SP 800-53 Rev 5 / MA: Maintenance / MA-05-00,MITRE SAFE-AI,DTOP-OLD
+sub_7f9d4a92b4,NIST SP 800-53 Rev 5 / MA: Maintenance / MA-06-00,MITRE SAFE-AI,DTOP-OLD
+sub_879af5107f,NIST SP 800-53 Rev 5 / PE: Physical and Environmental Protection / PE-11-00,MITRE SAFE-AI,DTOP-OLD
+sub_837b31b771,NIST SP 800-53 Rev 5 / PL: Planning / PL-02-00,MITRE SAFE-AI,DTOP-OLD
+sub_af6667c5f0,NIST SP 800-53 Rev 5 / PL: Planning / PL-04-00,MITRE SAFE-AI,DTOP-OLD
+sub_d9588588fd,NIST SP 800-53 Rev 5 / PL: Planning / PL-08-00,MITRE SAFE-AI,DTOP-OLD
+sub_12ad5eb185,NIST SP 800-53 Rev 5 / PM: Program Management / PM-07-00,MITRE SAFE-AI,DTOP-OLD
+sub_fb982e5a74,NIST SP 800-53 Rev 5 / PM: Program Management / PM-12-00,MITRE SAFE-AI,DTOP-OLD
+sub_27ff7087f5,NIST SP 800-53 Rev 5 / PM: Program Management / PM-18-00,MITRE SAFE-AI,DTOP-OLD
+sub_d1b4326809,NIST SP 800-53 Rev 5 / PM: Program Management / PM-30-00,MITRE SAFE-AI,DTOP-OLD
+sub_a6cc505ffa,NIST SP 800-53 Rev 5 / RA: Risk Assessment / RA-03-00,MITRE SAFE-AI,DTOP-OLD
+sub_a961fc245e,NIST SP 800-53 Rev 5 / RA: Risk Assessment / RA-05-00,MITRE SAFE-AI,DTOP-OLD
+sub_c396f0ed93,NIST SP 800-53 Rev 5 / SA: System and Services Acquisition / SA-03-02,MITRE SAFE-AI,DTOP-OLD
+sub_deb0802e00,NIST SP 800-53 Rev 5 / SA: System and Services Acquisition / SA-08-00,MITRE SAFE-AI,DTOP-OLD
+sub_71cef58bae,NIST SP 800-53 Rev 5 / SA: System and Services Acquisition / SA-09-00,MITRE SAFE-AI,DTOP-OLD
+sub_44b25ef693,NIST SP 800-53 Rev 5 / SA: System and Services Acquisition / SA-09-05,MITRE SAFE-AI,DTOP-OLD
+sub_5f76db0bbe,NIST SP 800-53 Rev 5 / SA: System and Services Acquisition / SA-09-06,MITRE SAFE-AI,DTOP-OLD
+sub_4244a39bb5,NIST SP 800-53 Rev 5 / SA: System and Services Acquisition / SA-09-08,MITRE SAFE-AI,DTOP-OLD
+sub_3dba7d1f71,NIST SP 800-53 Rev 5 / SA: System and Services Acquisition / SA-10-00,MITRE SAFE-AI,DTOP-OLD
+sub_33355a944e,NIST SP 800-53 Rev 5 / SA: System and Services Acquisition / SA-17-00,MITRE SAFE-AI,DTOP-OLD
+sub_380e7fbf87,NIST SP 800-53 Rev 5 / SA: System and Services Acquisition / SA-22-00,MITRE SAFE-AI,DTOP-OLD
+sub_f6d525fc53,NIST SP 800-53 Rev 5 / SC: System and Communications Protection / SC-02-00,MITRE SAFE-AI,DTOP-OLD
+sub_d96c1bd0f0,NIST SP 800-53 Rev 5 / SC: System and Communications Protection / SC-03-00,MITRE SAFE-AI,DTOP-OLD
+sub_4ae9923034,NIST SP 800-53 Rev 5 / SC: System and Communications Protection / SC-04-00,MITRE SAFE-AI,DTOP-OLD
+sub_013bcb9549,NIST SP 800-53 Rev 5 / SC: System and Communications Protection / SC-05-00,MITRE SAFE-AI,DTOP-OLD
+sub_ac802dfe8f,NIST SP 800-53 Rev 5 / SC: System and Communications Protection / SC-06-00,MITRE SAFE-AI,DTOP-OLD
+sub_050a5cdb92,NIST SP 800-53 Rev 5 / SC: System and Communications Protection / SC-07-00,MITRE SAFE-AI,DTOP-OLD
+sub_06815a8294,NIST SP 800-53 Rev 5 / SC: System and Communications Protection / SC-08-00,MITRE SAFE-AI,DTOP-OLD
+sub_202a410055,NIST SP 800-53 Rev 5 / SC: System and Communications Protection / SC-10-00,MITRE SAFE-AI,DTOP-OLD
+sub_7b363d5874,NIST SP 800-53 Rev 5 / SC: System and Communications Protection / SC-12-00,MITRE SAFE-AI,DTOP-OLD
+sub_f1707d506b,NIST SP 800-53 Rev 5 / SC: System and Communications Protection / SC-13-00,MITRE SAFE-AI,DTOP-OLD
+sub_fb546410c4,NIST SP 800-53 Rev 5 / SC: System and Communications Protection / SC-15-00,MITRE SAFE-AI,DTOP-OLD
+sub_9d44b8eace,NIST SP 800-53 Rev 5 / SC: System and Communications Protection / SC-17-00,MITRE SAFE-AI,DTOP-OLD
+sub_0f8b47363e,NIST SP 800-53 Rev 5 / SC: System and Communications Protection / SC-18-00,MITRE SAFE-AI,DTOP-OLD
+sub_ad938aafd0,NIST SP 800-53 Rev 5 / SC: System and Communications Protection / SC-23-00,MITRE SAFE-AI,DTOP-OLD
+sub_126009b1b0,NIST SP 800-53 Rev 5 / SC: System and Communications Protection / SC-24-00,MITRE SAFE-AI,DTOP-OLD
+sub_61d7f76b1c,NIST SP 800-53 Rev 5 / SC: System and Communications Protection / SC-28-00,MITRE SAFE-AI,DTOP-OLD
+sub_2566f199d0,NIST SP 800-53 Rev 5 / SC: System and Communications Protection / SC-37-00,MITRE SAFE-AI,DTOP-OLD
+sub_bd39a96530,NIST SP 800-53 Rev 5 / SC: System and Communications Protection / SC-39-00,MITRE SAFE-AI,DTOP-OLD
+sub_dfc482d395,NIST SP 800-53 Rev 5 / SI: System and Information Integrity / SI-02-00,MITRE SAFE-AI,DTOP-OLD
+sub_bc31f6bb3d,NIST SP 800-53 Rev 5 / SI: System and Information Integrity / SI-03-00,MITRE SAFE-AI,DTOP-OLD
+sub_6ee9442283,NIST SP 800-53 Rev 5 / SI: System and Information Integrity / SI-04-00,MITRE SAFE-AI,DTOP-OLD
+sub_a87120da28,NIST SP 800-53 Rev 5 / SI: System and Information Integrity / SI-05-00,MITRE SAFE-AI,DTOP-OLD
+sub_825ff6732d,NIST SP 800-53 Rev 5 / SI: System and Information Integrity / SI-07-00,MITRE SAFE-AI,DTOP-OLD
+sub_dd9bc5d587,NIST SP 800-53 Rev 5 / SI: System and Information Integrity / SI-10-00,MITRE SAFE-AI,DTOP-OLD
+sub_283fced35a,NIST SP 800-53 Rev 5 / SI: System and Information Integrity / SI-11-00,MITRE SAFE-AI,DTOP-OLD
+sub_4aeb56b870,NIST SP 800-53 Rev 5 / SI: System and Information Integrity / SI-16-00,MITRE SAFE-AI,DTOP-OLD
+sub_ac70cc10c5,NIST SP 800-53 Rev 5 / SI: System and Information Integrity / SI-20-00,MITRE SAFE-AI,DTOP-OLD
+sub_b613e57182,NIST SP 800-53 Rev 5 / SR: Supply Chain Risk Management / SR-01-00,MITRE SAFE-AI,DTOP-OLD
+sub_c3331e7f7d,NIST SP 800-53 Rev 5 / SR: Supply Chain Risk Management / SR-02-00,MITRE SAFE-AI,DTOP-OLD
+sub_7ed90dc44e,NIST SP 800-53 Rev 5 / SR: Supply Chain Risk Management / SR-03-00,MITRE SAFE-AI,DTOP-OLD
+sub_a6f3c49190,NIST SP 800-53 Rev 5 / SR: Supply Chain Risk Management / SR-04-00,MITRE SAFE-AI,DTOP-OLD
+sub_7ef00206bd,NIST SP 800-53 Rev 5 / SR: Supply Chain Risk Management / SR-05-00,MITRE SAFE-AI,DTOP-OLD
+sub_f0048e01e0,NIST SP 800-53 Rev 5 / SR: Supply Chain Risk Management / SR-06-00,MITRE SAFE-AI,DTOP-OLD
+sub_d76c241b69,NIST SP 800-53 Rev 5 / SR: Supply Chain Risk Management / SR-08-00,MITRE SAFE-AI,DTOP-OLD
+sub_97ac8476d2,NIST SP 800-53 Rev 5 / SR: Supply Chain Risk Management / SR-09-00,MITRE SAFE-AI,DTOP-OLD
+sub_68acb5af43,NIST SP 800-53 Rev 5 / SR: Supply Chain Risk Management / SR-11-00,MITRE SAFE-AI,DTOP-OLD
+sub_080b8d9b75,1. General controls / governance control / #AI PROGRAM,OWASP AI Exchange,DTOP-OLD
+sub_09deca7422,1. General controls / governance control / #SEC PROGRAM,OWASP AI Exchange,DTOP-OLD
+sub_41ced6e766,1. General controls / governance control / #SEC DEV PROGRAM,OWASP AI Exchange,DTOP-OLD
+sub_abf6268da0,1. General controls / governance control / #DEV PROGRAM,OWASP AI Exchange,DTOP-OLD
+sub_450d31747f,1. General controls / governance control / #CHECK COMPLIANCE,OWASP AI Exchange,DTOP-OLD
+sub_4b7830bc7e,1. General controls / governance control / #SEC EDUCATE,OWASP AI Exchange,DTOP-OLD
+sub_76414b460e,1. General controls / development-time and runtime control / #DATA MINIMIZE,OWASP AI Exchange,DTOP-OLD
+sub_d2f222aee4,1. General controls / development-time and runtime control / #ALLOWED DATA,OWASP AI Exchange,DTOP-OLD
+sub_0cc0440656,1. General controls / development-time and runtime control / #SHORT RETAIN,OWASP AI Exchange,DTOP-OLD
+sub_693f5ce496,1. General controls / development-time AI engineer control / #OBFUSCATE TRAINING DATA,OWASP AI Exchange,DTOP-OLD
+sub_8f434d0e8e,1. General controls / development-time and runtime control / #DISCRETE,OWASP AI Exchange,DTOP-OLD
+sub_b3d7d70377,1. General controls / runtime control / #OVERSIGHT,OWASP AI Exchange,DTOP-OLD
+sub_9033eb54c9,1. General controls / runtime information security control / #LEAST MODEL PRIVILEGE,OWASP AI Exchange,DTOP-OLD
+sub_bdd997628a,1. General controls / development-time and runtime AI engineer control / #MODEL ALIGNMENT,OWASP AI Exchange,DTOP-OLD
+sub_8cda6bd10e,1. General controls / governance and runtime control / #AI TRANSPARENCY,OWASP AI Exchange,DTOP-OLD
+sub_f8e6a5cc32,1. General controls / development-time and runtime AI engineer control / #CONTINUOUS VALIDATION,OWASP AI Exchange,DTOP-OLD
+sub_0c9476318f,1. General controls / runtime AI engineer control / #EXPLAINABILITY,OWASP AI Exchange,DTOP-OLD
+sub_3b0656e107,1. General controls / development-time and runtime AI engineer control / #UNWANTED BIAS TESTING,OWASP AI Exchange,DTOP-OLD
+sub_647ddab281,2. Threats through use / runtime information security control for input threats / #MONITOR USE,OWASP AI Exchange,DTOP-OLD
+sub_3fc9a4633c,2. Threats through use / runtime information security control for input threats / #RATE LIMIT,OWASP AI Exchange,DTOP-OLD
+sub_52838f5ec9,2. Threats through use / runtime information security control for input threats / #MODEL ACCESS CONTROL,OWASP AI Exchange,DTOP-OLD
+sub_cf3ccf786c,2. Threats through use / runtime AI engineer control for input threats / #ANOMALOUS INPUT HANDLING,OWASP AI Exchange,DTOP-OLD
+sub_6ebd5be24e,2. Threats through use / runtime AI engineer control for input threats / #UNWANTED INPUT SERIES HANDLING,OWASP AI Exchange,DTOP-OLD
+sub_67f4242844,2. Threats through use / runtime AI engineer control for input threats / #OBSCURE CONFIDENCE,OWASP AI Exchange,DTOP-OLD
+sub_b5a08b8102,2. Threats through use / runtime AI engineer control for input threats / #EVASION INPUT HANDLING,OWASP AI Exchange,DTOP-OLD
+sub_0d5e63af3b,2. Threats through use / development-time AI engineer control for input threats / #EVASION ROBUST MODEL,OWASP AI Exchange,DTOP-OLD
+sub_9c3512bba1,2. Threats through use / development-time AI engineer control for input threats / #TRAIN ADVERSARIAL,OWASP AI Exchange,DTOP-OLD
+sub_0f22cee71a,2. Threats through use / runtime AI engineer control for input threats / #INPUT DISTORTION,OWASP AI Exchange,DTOP-OLD
+sub_c94430dc11,2. Threats through use / development-time AI engineer control for input threats / #ADVERSARIAL ROBUST DISTILLATION,OWASP AI Exchange,DTOP-OLD
+sub_1e16e24b2a,2. Threats through use / runtime AI engineer controls against input threats / #PROMPT INJECTION I/O HANDLING,OWASP AI Exchange,DTOP-OLD
+sub_454c9ef092,2. Threats through use / runtime information security control against input threats / #INPUT SEGREGATION,OWASP AI Exchange,DTOP-OLD
+sub_4047b8b626,2. Threats through use / runtime information security control for input threats / #SENSITIVE OUTPUT HANDLING,OWASP AI Exchange,DTOP-OLD
+sub_bd07b53a8b,2. Threats through use / development-time AI engineer control for input threats / #SMALL MODEL,OWASP AI Exchange,DTOP-OLD
+sub_1da704c32b,2. Threats through use / development-time AI engineer control for input threats / #MODEL WATERMARKING,OWASP AI Exchange,DTOP-OLD
+sub_8b25178f58,2. Threats through use / runtime information security control for input threats / #DOS INPUT VALIDATION,OWASP AI Exchange,DTOP-OLD
+sub_2df5eed9c2,2. Threats through use / runtime information security control for input threats / #LIMIT RESOURCES,OWASP AI Exchange,DTOP-OLD
+sub_db03da1e34,3. Development-time threats / development-time information security control / #DEV SECURITY,OWASP AI Exchange,DTOP-OLD
+sub_7ffcff3283,3. Development-time threats / development-time information security control / #SEGREGATE DATA,OWASP AI Exchange,DTOP-OLD
+sub_6f1994af17,3. Development-time threats / development-time information security control / #CONF COMPUTE,OWASP AI Exchange,DTOP-OLD
+sub_8cd5b3c13d,3. Development-time threats / development-time AI engineer control / #FEDERATED LEARNING,OWASP AI Exchange,DTOP-OLD
+sub_b8515b2409,3. Development-time threats / development-time information security control / #SUPPLY CHAIN MANAGE,OWASP AI Exchange,DTOP-OLD
+sub_453ad2286a,3. Development-time threats / development-time AI engineer control - including specific runtime implementation / #MODEL ENSEMBLE,OWASP AI Exchange,DTOP-OLD
+sub_ef7470deb5,3. Development-time threats / development-time AI engineer control - pre-training / #MORE TRAIN DATA,OWASP AI Exchange,DTOP-OLD
+sub_2fc8cbfb01,3. Development-time threats / development-time AI engineer control - pre-training / #DATA QUALITY CONTROL,OWASP AI Exchange,DTOP-OLD
+sub_0550f09bbd,3. Development-time threats / development-time AI-engineer control - pre-training / #TRAIN DATA DISTORTION,OWASP AI Exchange,DTOP-OLD
+sub_8d73347e84,3. Development-time threats / development-time AI engineer control - post-training / #POISON ROBUST MODEL,OWASP AI Exchange,DTOP-OLD
+sub_9abd4b9308,3. Development-time threats / development-time AI engineer control - pre-training / #TRAIN ADVERSARIAL,OWASP AI Exchange,DTOP-OLD
+sub_2cd4943eab,4. Runtime application security threats / runtime information security control against conventional security threats / #RUNTIME MODEL INTEGRITY,OWASP AI Exchange,DTOP-OLD
+sub_f796715fbf,4. Runtime application security threats / runtime information security control against conventional security threats / #RUNTIME MODEL IO INTEGRITY,OWASP AI Exchange,DTOP-OLD
+sub_e17f251f6a,4. Runtime application security threats / runtime information security control against conventional security threats / #RUNTIME MODEL CONFIDENTIALITY,OWASP AI Exchange,DTOP-OLD
+sub_811a843ba2,4. Runtime application security threats / runtime information security control against conventional security threats / #MODEL OBFUSCATION,OWASP AI Exchange,DTOP-OLD
+sub_ff2fc9bc98,4. Runtime application security threats / runtime information security control against conventional security threats / #ENCODE MODEL OUTPUT,OWASP AI Exchange,DTOP-OLD
+sub_2d42ea8ccb,4. Runtime application security threats / runtime information security control against conventional security threats / #MODEL INPUT CONFIDENTIALITY,OWASP AI Exchange,DTOP-OLD
+sub_b0676763b9,4. Runtime application security threats / runtime information security control against conventional security threats / #AUGMENTATION DATA CONFIDENTIALITY,OWASP AI Exchange,DTOP-OLD
+sub_d0734a1e3b,4. Runtime application security threats / runtime information security control against conventional security threats / #AUGMENTATION DATA INTEGRITY,OWASP AI Exchange,DTOP-OLD
+sub_386f4afc2e,"GOVERN / GOVERN 1: Policies, processes, procedures, and practices across the organization related to the mapping, measuring, and managing of AI risks are in place, transparent, and implemented effectively. / GOVERN 1.1",NIST AI RMF 1.0,DTOP-OLD
+sub_151d1ec9fd,"GOVERN / GOVERN 1: Policies, processes, procedures, and practices across the organization related to the mapping, measuring, and managing of AI risks are in place, transparent, and implemented effectively. / GOVERN 1.2",NIST AI RMF 1.0,DTOP-OLD
+sub_88cf1f5d70,"GOVERN / GOVERN 1: Policies, processes, procedures, and practices across the organization related to the mapping, measuring, and managing of AI risks are in place, transparent, and implemented effectively. / GOVERN 1.3",NIST AI RMF 1.0,DTOP-OLD
+sub_9c6e96659b,"GOVERN / GOVERN 1: Policies, processes, procedures, and practices across the organization related to the mapping, measuring, and managing of AI risks are in place, transparent, and implemented effectively. / GOVERN 1.4",NIST AI RMF 1.0,DTOP-OLD
+sub_fd4c40fe6d,"GOVERN / GOVERN 1: Policies, processes, procedures, and practices across the organization related to the mapping, measuring, and managing of AI risks are in place, transparent, and implemented effectively. / GOVERN 1.5",NIST AI RMF 1.0,DTOP-OLD
+sub_e373eb9e28,"GOVERN / GOVERN 1: Policies, processes, procedures, and practices across the organization related to the mapping, measuring, and managing of AI risks are in place, transparent, and implemented effectively. / GOVERN 1.6",NIST AI RMF 1.0,DTOP-OLD
+sub_1887f35e6d,"GOVERN / GOVERN 1: Policies, processes, procedures, and practices across the organization related to the mapping, measuring, and managing of AI risks are in place, transparent, and implemented effectively. / GOVERN 1.7",NIST AI RMF 1.0,DTOP-OLD
+sub_0405360988,"GOVERN / GOVERN 2: Accountability structures are in place so that the appropriate teams and individuals are empowered, responsible, and trained for mapping, measuring, and managing AI risks. / GOVERN 2.1",NIST AI RMF 1.0,DTOP-OLD
+sub_5a185a4997,"GOVERN / GOVERN 2: Accountability structures are in place so that the appropriate teams and individuals are empowered, responsible, and trained for mapping, measuring, and managing AI risks. / GOVERN 2.2",NIST AI RMF 1.0,DTOP-OLD
+sub_9e191bf5de,"GOVERN / GOVERN 2: Accountability structures are in place so that the appropriate teams and individuals are empowered, responsible, and trained for mapping, measuring, and managing AI risks. / GOVERN 2.3",NIST AI RMF 1.0,DTOP-OLD
+sub_a734e0ddc4,"GOVERN / GOVERN 3: Workforce diversity, equity, inclusion, and accessibility processes are prioritized in the mapping, measuring, and managing of AI risks throughout the lifecycle. / GOVERN 3.1",NIST AI RMF 1.0,DTOP-OLD
+sub_5f5a50b294,"GOVERN / GOVERN 3: Workforce diversity, equity, inclusion, and accessibility processes are prioritized in the mapping, measuring, and managing of AI risks throughout the lifecycle. / GOVERN 3.2",NIST AI RMF 1.0,DTOP-OLD
+sub_7925c97861,GOVERN / GOVERN 4: Organizational teams are committed to a culture that considers and communicates AI risk. / GOVERN 4.1,NIST AI RMF 1.0,DTOP-OLD
+sub_602f8cd6fd,GOVERN / GOVERN 4: Organizational teams are committed to a culture that considers and communicates AI risk. / GOVERN 4.2,NIST AI RMF 1.0,DTOP-OLD
+sub_1b3f593638,GOVERN / GOVERN 4: Organizational teams are committed to a culture that considers and communicates AI risk. / GOVERN 4.3,NIST AI RMF 1.0,DTOP-OLD
+sub_35930bbbb7,GOVERN / GOVERN 5: Processes are in place for robust engagement with relevant AI actors. / GOVERN 5.1,NIST AI RMF 1.0,DTOP-OLD
+sub_5862b9e17a,GOVERN / GOVERN 5: Processes are in place for robust engagement with relevant AI actors. / GOVERN 5.2,NIST AI RMF 1.0,DTOP-OLD
+sub_3261785f66,GOVERN / GOVERN 6: Policies and procedures are in place to address AI risks and benefits arising from third-party software and data and other supply chain issues. / GOVERN 6.1,NIST AI RMF 1.0,DTOP-OLD
+sub_e361f487dd,GOVERN / GOVERN 6: Policies and procedures are in place to address AI risks and benefits arising from third-party software and data and other supply chain issues. / GOVERN 6.2,NIST AI RMF 1.0,DTOP-OLD
+sub_a8736a1938,MAP / MAP 1: Context is established and understood. / MAP 1.1,NIST AI RMF 1.0,DTOP-OLD
+sub_0a865a4675,MAP / MAP 1: Context is established and understood. / MAP 1.2,NIST AI RMF 1.0,DTOP-OLD
+sub_0774f36ffc,MAP / MAP 1: Context is established and understood. / MAP 1.3,NIST AI RMF 1.0,DTOP-OLD
+sub_6ad0e9e7ca,MAP / MAP 1: Context is established and understood. / MAP 1.4,NIST AI RMF 1.0,DTOP-OLD
+sub_04bc430d23,MAP / MAP 1: Context is established and understood. / MAP 1.5,NIST AI RMF 1.0,DTOP-OLD
+sub_d2aa5f9372,MAP / MAP 1: Context is established and understood. / MAP 1.6,NIST AI RMF 1.0,DTOP-OLD
+sub_b6e0fa27dd,MAP / MAP 2: Categorization of the AI system is performed. / MAP 2.1,NIST AI RMF 1.0,DTOP-OLD
+sub_a24972ade2,MAP / MAP 2: Categorization of the AI system is performed. / MAP 2.2,NIST AI RMF 1.0,DTOP-OLD
+sub_67fbb75fa4,MAP / MAP 2: Categorization of the AI system is performed. / MAP 2.3,NIST AI RMF 1.0,DTOP-OLD
+sub_76894d4f8c,"MAP / MAP 3: AI capabilities, targeted usage, goals, and expected benefits and costs compared with appropriate benchmarks are understood. / MAP 3.1",NIST AI RMF 1.0,DTOP-OLD
+sub_05e921e625,"MAP / MAP 3: AI capabilities, targeted usage, goals, and expected benefits and costs compared with appropriate benchmarks are understood. / MAP 3.2",NIST AI RMF 1.0,DTOP-OLD
+sub_fe5e714764,"MAP / MAP 3: AI capabilities, targeted usage, goals, and expected benefits and costs compared with appropriate benchmarks are understood. / MAP 3.3",NIST AI RMF 1.0,DTOP-OLD
+sub_0d18547913,"MAP / MAP 3: AI capabilities, targeted usage, goals, and expected benefits and costs compared with appropriate benchmarks are understood. / MAP 3.4",NIST AI RMF 1.0,DTOP-OLD
+sub_5b55ebce2c,"MAP / MAP 3: AI capabilities, targeted usage, goals, and expected benefits and costs compared with appropriate benchmarks are understood. / MAP 3.5",NIST AI RMF 1.0,DTOP-OLD
+sub_f199d46619,MAP / MAP 4: Risks and benefits are mapped for all components of the AI system including third-party software and data. / MAP 4.1,NIST AI RMF 1.0,DTOP-OLD
+sub_4ee0ab1766,MAP / MAP 4: Risks and benefits are mapped for all components of the AI system including third-party software and data. / MAP 4.2,NIST AI RMF 1.0,DTOP-OLD
+sub_ae4265db9a,"MAP / MAP 5: Impacts to individuals, groups, communities, organizations, and society are characterized. / MAP 5.1",NIST AI RMF 1.0,DTOP-OLD
+sub_bdd5046983,"MAP / MAP 5: Impacts to individuals, groups, communities, organizations, and society are characterized. / MAP 5.2",NIST AI RMF 1.0,DTOP-OLD
+sub_f9a0c89d72,MEASURE / MEASURE 1: Appropriate methods and metrics are identified and applied. / MEASURE 1.1,NIST AI RMF 1.0,DTOP-OLD
+sub_3ce49f9023,MEASURE / MEASURE 1: Appropriate methods and metrics are identified and applied. / MEASURE 1.2,NIST AI RMF 1.0,DTOP-OLD
+sub_cc345d11ed,MEASURE / MEASURE 1: Appropriate methods and metrics are identified and applied. / MEASURE 1.3,NIST AI RMF 1.0,DTOP-OLD
+sub_b3269042b8,MEASURE / MEASURE 2: AI systems are evaluated for trustworthy characteristics. / MEASURE 2.1,NIST AI RMF 1.0,DTOP-OLD
+sub_66d584d090,MEASURE / MEASURE 2: AI systems are evaluated for trustworthy characteristics. / MEASURE 2.2,NIST AI RMF 1.0,DTOP-OLD
+sub_71b97aff77,MEASURE / MEASURE 2: AI systems are evaluated for trustworthy characteristics. / MEASURE 2.3,NIST AI RMF 1.0,DTOP-OLD
+sub_f11df5e1d5,MEASURE / MEASURE 2: AI systems are evaluated for trustworthy characteristics. / MEASURE 2.4,NIST AI RMF 1.0,DTOP-OLD
+sub_19e6037630,MEASURE / MEASURE 2: AI systems are evaluated for trustworthy characteristics. / MEASURE 2.5,NIST AI RMF 1.0,DTOP-OLD
+sub_3c62b237a6,MEASURE / MEASURE 2: AI systems are evaluated for trustworthy characteristics. / MEASURE 2.6,NIST AI RMF 1.0,DTOP-OLD
+sub_7ca5befa6d,MEASURE / MEASURE 2: AI systems are evaluated for trustworthy characteristics. / MEASURE 2.7,NIST AI RMF 1.0,DTOP-OLD
+sub_d52d9fe434,MEASURE / MEASURE 2: AI systems are evaluated for trustworthy characteristics. / MEASURE 2.8,NIST AI RMF 1.0,DTOP-OLD
+sub_d409299788,MEASURE / MEASURE 2: AI systems are evaluated for trustworthy characteristics. / MEASURE 2.9,NIST AI RMF 1.0,DTOP-OLD
+sub_6ebe7fb2c9,MEASURE / MEASURE 2: AI systems are evaluated for trustworthy characteristics. / MEASURE 2.10,NIST AI RMF 1.0,DTOP-OLD
+sub_9a262109cd,MEASURE / MEASURE 2: AI systems are evaluated for trustworthy characteristics. / MEASURE 2.11,NIST AI RMF 1.0,DTOP-OLD
+sub_05c190c1c8,MEASURE / MEASURE 2: AI systems are evaluated for trustworthy characteristics. / MEASURE 2.12,NIST AI RMF 1.0,DTOP-OLD
+sub_c9d06f2726,MEASURE / MEASURE 2: AI systems are evaluated for trustworthy characteristics. / MEASURE 2.13,NIST AI RMF 1.0,DTOP-OLD
+sub_d5dbb66366,MEASURE / MEASURE 3: Mechanisms for tracking identified AI risks over time are in place. / MEASURE 3.1,NIST AI RMF 1.0,DTOP-OLD
+sub_eae2767e5f,MEASURE / MEASURE 3: Mechanisms for tracking identified AI risks over time are in place. / MEASURE 3.2,NIST AI RMF 1.0,DTOP-OLD
+sub_253029b7f8,MEASURE / MEASURE 3: Mechanisms for tracking identified AI risks over time are in place. / MEASURE 3.3,NIST AI RMF 1.0,DTOP-OLD
+sub_b54f629ee9,MEASURE / MEASURE 4: Feedback about efficacy of measurement is gathered and assessed. / MEASURE 4.1,NIST AI RMF 1.0,DTOP-OLD
+sub_977338516a,MEASURE / MEASURE 4: Feedback about efficacy of measurement is gathered and assessed. / MEASURE 4.2,NIST AI RMF 1.0,DTOP-OLD
+sub_c0a82859bf,MEASURE / MEASURE 4: Feedback about efficacy of measurement is gathered and assessed. / MEASURE 4.3,NIST AI RMF 1.0,DTOP-OLD
+sub_8ca21d4e95,"MANAGE / MANAGE 1: AI risks based on assessments and other analytical output from the MAP and MEASURE functions are prioritized, responded to, and managed. / MANAGE 1.1",NIST AI RMF 1.0,DTOP-OLD
+sub_bec0c4353e,"MANAGE / MANAGE 1: AI risks based on assessments and other analytical output from the MAP and MEASURE functions are prioritized, responded to, and managed. / MANAGE 1.2",NIST AI RMF 1.0,DTOP-OLD
+sub_636b7da384,"MANAGE / MANAGE 1: AI risks based on assessments and other analytical output from the MAP and MEASURE functions are prioritized, responded to, and managed. / MANAGE 1.3",NIST AI RMF 1.0,DTOP-OLD
+sub_18d6400cb6,"MANAGE / MANAGE 1: AI risks based on assessments and other analytical output from the MAP and MEASURE functions are prioritized, responded to, and managed. / MANAGE 1.4",NIST AI RMF 1.0,DTOP-OLD
+sub_96e0b0680d,"MANAGE / MANAGE 2: Strategies to maximize AI benefits and minimize negative impacts are planned, prepared, implemented, documented, and informed by input from relevant AI actors. / MANAGE 2.1",NIST AI RMF 1.0,DTOP-OLD
+sub_a1c9cce5d1,"MANAGE / MANAGE 2: Strategies to maximize AI benefits and minimize negative impacts are planned, prepared, implemented, documented, and informed by input from relevant AI actors. / MANAGE 2.2",NIST AI RMF 1.0,DTOP-OLD
+sub_764aa07765,"MANAGE / MANAGE 2: Strategies to maximize AI benefits and minimize negative impacts are planned, prepared, implemented, documented, and informed by input from relevant AI actors. / MANAGE 2.3",NIST AI RMF 1.0,DTOP-OLD
+sub_5e6c047a6d,"MANAGE / MANAGE 2: Strategies to maximize AI benefits and minimize negative impacts are planned, prepared, implemented, documented, and informed by input from relevant AI actors. / MANAGE 2.4",NIST AI RMF 1.0,DTOP-OLD
+sub_45ed0ef4b3,MANAGE / MANAGE 3: AI risks and benefits from third-party entities are managed. / MANAGE 3.1,NIST AI RMF 1.0,DTOP-OLD
+sub_b099211d8e,MANAGE / MANAGE 3: AI risks and benefits from third-party entities are managed. / MANAGE 3.2,NIST AI RMF 1.0,DTOP-OLD
+sub_d153d86922,"MANAGE / MANAGE 4: Risk treatments, including response and recovery, and communication plans for the identified and measured AI risks are documented and monitored regularly. / MANAGE 4.1",NIST AI RMF 1.0,DTOP-OLD
+sub_4a5f6075a8,"MANAGE / MANAGE 4: Risk treatments, including response and recovery, and communication plans for the identified and measured AI risks are documented and monitored regularly. / MANAGE 4.2",NIST AI RMF 1.0,DTOP-OLD
+sub_1e9bb922b5,"MANAGE / MANAGE 4: Risk treatments, including response and recovery, and communication plans for the identified and measured AI risks are documented and monitored regularly. / MANAGE 4.3",NIST AI RMF 1.0,DTOP-OLD

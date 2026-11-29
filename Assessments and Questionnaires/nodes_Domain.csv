@@ -1,15 +1,20 @@
-domain_id,name,domain_kind,statement_count,source_document
-dom_cri_iam,IAM,cri_dtom,10,DTOP-OLD
-dom_cri_tpr,TPR,cri_dtom,4,DTOP-OLD
-dom_cri_cps,CPS,cri_dtom,20,DTOP-OLD
-dom_cri_aps,APS,cri_dtom,10,DTOP-OLD
-dom_cri_ins,INS,cri_dtom,10,DTOP-OLD
-dom_cri_cdr,CDR,cri_dtom,11,DTOP-OLD
-dom_cri_pps,PPS,cri_dtom,14,DTOP-OLD
-dom_cri_dpp,DPP,cri_dtom,6,DTOP-OLD
-dom_mat_idp,IdP,maturity,76,DTOP-OLD
-dom_mat_xdr,XDR,maturity,144,DTOP-OLD
-dom_mat_siem,SIEM,maturity,41,DTOP-OLD
-dom_mat_hris,HRIS,maturity,174,DTOP-OLD
-dom_mat_csp,CSP,maturity,87,DTOP-OLD
-dom_mat_dgp,DGP,maturity,166,DTOP-OLD
+domain_id,name,code,domain_kind,statement_count,agent,route,source_path,source_document
+dom_exp_iam,Identity and Access Management,IAM,expert,80,,,client/src/data/cprm_statements.json,DTOP-OLD
+dom_exp_ins,Infrastructure and Network Security,INS,expert,99,,,client/src/data/cprm_statements.json,DTOP-OLD
+dom_exp_aps,Application Security (Secure SDLC),APS,expert,72,,,client/src/data/cprm_statements.json,DTOP-OLD
+dom_exp_cps,Cloud and Platform Security,CPS,expert,67,,,client/src/data/cprm_statements.json,DTOP-OLD
+dom_exp_cdr,Cyber Defence and Resilience,CDR,expert,155,,,client/src/data/cprm_statements.json,DTOP-OLD
+dom_exp_dpp,"Data Privacy, Protection and Governance",DPP,expert,265,,,client/src/data/cprm_statements.json,DTOP-OLD
+dom_exp_tpr,Third-Party or Supply Chain Risk Management,TPR,expert,131,,,client/src/data/cprm_statements.json,DTOP-OLD
+dom_exp_pps,Personnel & Physical Security,PPS,expert,95,,,client/src/data/cprm_statements.json,DTOP-OLD
+dom_exp_ais,AI Safety & Security,AIS,expert,257,,,client/src/data/cprm_statements.json,DTOP-OLD
+dom_exp_gen,Governance & Enterprise Risk (Domain-Agnostic),GEN,expert,49,,,client/src/data/cprm_statements.json,DTOP-OLD
+dom_mat_iam,Identity and Access Management,IAM,maturity,145,IdentityProvider,/dtop/api/v3/maturity-assessment/IAM/,server/services/agents/domains/assessments/llmAssessment/statments/IAM-Identity-and-Access-Management.md,DTOP-OLD
+dom_mat_ins,Infrastructure and Network Security,INS,maturity,220,NetworkSecurity,/dtop/api/v3/maturity-assessment/INS/,server/services/agents/domains/assessments/llmAssessment/statments/INS-Infrastructure-and-Network-Security.md,DTOP-OLD
+dom_mat_aps,Application and Product Security,APS,maturity,172,ApplicationSecurity,/dtop/api/v3/maturity-assessment/APS/,server/services/agents/domains/assessments/llmAssessment/statments/APS-Application-and-Product-Security.md,DTOP-OLD
+dom_mat_cps,Cloud and Platform Security,CPS,maturity,76,CloudSecurityPosture,/dtop/api/v3/maturity-assessment/CPS/,server/services/agents/domains/assessments/llmAssessment/statments/CPS-Cloud-and-Platform-Security.md,DTOP-OLD
+dom_mat_cdr,Cyber Defence and Resilience,CDR,maturity,325,CyberDefenceResilience,/dtop/api/v3/maturity-assessment/CDR/,server/services/agents/domains/assessments/llmAssessment/statments/CDR-Cyber-Defence-and-Resilience.md,DTOP-OLD
+dom_mat_dpp,"Data Privacy, Protection and Governance",DPP,maturity,407,DataGovernanceAndPrivacy,/dtop/api/v3/maturity-assessment/DPP/,server/services/agents/domains/assessments/llmAssessment/statments/DPP-Data-Privacy-Protection-and-Governance.md,DTOP-OLD
+dom_mat_tpr,Third-Party or Supply Chain Risk,TPR,maturity,180,ThirdPartyRisk,/dtop/api/v3/maturity-assessment/TPR/,server/services/agents/domains/assessments/llmAssessment/statments/TPR-Third-Party-or-Supply-Chain-Risk.md,DTOP-OLD
+dom_mat_pps,Personnel & Physical Security,PPS,maturity,125,HumanResources,/dtop/api/v3/maturity-assessment/PPS/,server/services/agents/domains/assessments/llmAssessment/statments/PPS-Personnel-and-Physical-Security.md,DTOP-OLD
+dom_mat_ais,AI Safety & Security,AIS,maturity,281,AiSecurity,/dtop/api/v3/maturity-assessment/AIS/,server/services/agents/domains/assessments/llmAssessment/statments/AIS-AI-Safety-and-Security.md,DTOP-OLD
