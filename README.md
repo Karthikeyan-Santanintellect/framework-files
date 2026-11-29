@@ -15,7 +15,7 @@ verified**. See [New sources/source-audit.md](New sources/source-audit.md).
 
 ## Graph contents
 
-**94 frameworks + 5 source catalogues · 72,748 nodes · 146,274 relationships · 695 node labels · 1,034 relationship types**
+**94 frameworks + 5 source catalogues · 75,822 nodes · 149,415 relationships · 694 node labels · 1,033 relationship types**
 
 The 94 frameworks are the 26 originally verified, the 64 from `New sources/`, `201 CMR 17` and
 `42 CFR Part 2` (verified and loaded 2026-07-23), and `ISO/IEC 42001:2023` and `ISO/IEC 27701:2025`
